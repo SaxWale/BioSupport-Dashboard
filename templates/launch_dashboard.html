@@ -1,0 +1,70 @@
+{% extends "base.html" %}
+
+{% block title %}Launch Desktop Dashboard - Biosupport Clients{% endblock %}
+
+{% block content %}
+<div class="container-main">
+    <div class="row mb-4">
+        <div class="col-md-12">
+            <h2>PyQt5 Desktop Dashboard</h2>
+            <p class="text-muted">Launch the desktop client application</p>
+        </div>
+    </div>
+
+    <div class="alert alert-info" role="alert">
+        <strong>Desktop Application:</strong> The PyQt5 dashboard provides real-time monitoring of clients and tickets with automatic updates.
+    </div>
+
+    <div class="row">
+        <div class="col-md-8">
+            <div class="card mb-4">
+                <div class="card-body">
+                    <h5 class="card-title">About the Desktop Dashboard</h5>
+                    <p class="card-text">
+                        The PyQt5 desktop application provides:
+                    </p>
+                    <ul>
+                        <li>Real-time client status monitoring</li>
+                        <li>Support ticket management</li>
+                        <li>Live activity logging</li>
+                        <li>Network connectivity checks</li>
+                        <li>Quick action panel</li>
+                    </ul>
+                    <p class="text-muted mt-3">
+                        <strong>Note:</strong> The desktop application requires Python 3.10+ and PyQt5 to be installed.
+                        It runs locally on your machine and connects to the same backend database.
+                    </p>
+                </div>
+            </div>
+
+            <div class="card">
+                <div class="card-body">
+                    <h5 class="card-title">System Requirements</h5>
+                    <ul>
+                        <li>Python 3.10 or higher</li>
+                        <li>PyQt5 framework</li>
+                        <li>Flask backend running</li>
+                        <li>Network connectivity for server communication</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-4">
+            <div class="card border-primary">
+                <div class="card-body">
+                    <h5 class="card-title">Getting Started</h5>
+                    <p class="card-text">
+                        To launch the desktop dashboard, run the following command in your terminal:
+                    </p>
+                    <pre><code>python main.py --dashboard</code></pre>
+                    <p class="card-text text-muted small mt-3">
+                        Make sure the Flask server is configured correctly and you have the necessary dependencies installed.
+                    </p>
+                    <a href="{{ url_for('dashboard') }}" class="btn btn-secondary btn-sm mt-3">Back to Web Dashboard</a>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}

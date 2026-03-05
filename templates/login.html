@@ -1,0 +1,178 @@
+{% extends "base.html" %}
+
+{% block title %}ERS BIO-SUPPORT Login{% endblock %}
+
+{% block content %}
+<style>
+    .login-container {
+        min-height: calc(100vh - 150px);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+    
+    .login-card {
+        max-width: 420px;
+        width: 100%;
+    }
+    
+    .login-header {
+        text-align: center;
+        padding: 2rem 1rem;
+        background: linear-gradient(135deg, rgba(0, 102, 255, 0.1), rgba(0, 255, 0, 0.05));
+        border-bottom: 2px solid var(--ers-blue);
+        border-radius: 8px 8px 0 0;
+    }
+    
+    .login-logo {
+        font-size: 3rem;
+        margin-bottom: 0.5rem;
+    }
+    
+    .login-title {
+        font-size: 1.8rem;
+        font-weight: 900;
+        letter-spacing: 1px;
+        background: linear-gradient(90deg, var(--ers-blue), var(--zk-green));
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+        background-clip: text;
+        margin-bottom: 0.5rem;
+    }
+    
+    .login-subtitle {
+        color: #a0a0a0;
+        font-size: 0.9rem;
+        letter-spacing: 2px;
+    }
+    
+    .form-group-custom {
+        margin-bottom: 1.5rem;
+        position: relative;
+    }
+    
+    .form-control::placeholder {
+        color: #666 !important;
+    }
+    
+    .login-btn {
+        height: 45px;
+        font-size: 1.1rem;
+        font-weight: 700;
+        letter-spacing: 1px;
+        background: linear-gradient(90deg, var(--ers-blue), #0052cc);
+        border: 2px solid var(--ers-blue);
+        color: white;
+        transition: all 0.3s ease;
+        position: relative;
+        overflow: hidden;
+    }
+    
+    .login-btn:hover {
+        background: linear-gradient(90deg, var(--zk-green), #00cc00);
+        border-color: var(--zk-green);
+        box-shadow: 0 0 20px rgba(0, 255, 0, 0.6);
+        color: #000;
+    }
+    
+    .login-btn::before {
+        content: '';
+        position: absolute;
+        top: 0;
+        left: -100%;
+        width: 100%;
+        height: 100%;
+        background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.2), transparent);
+        transition: left 0.5s;
+    }
+    
+    .login-btn:hover::before {
+        left: 100%;
+    }
+    
+    .security-info {
+        background: linear-gradient(135deg, rgba(0, 102, 255, 0.1), rgba(0, 204, 0, 0.05));
+        border-left: 4px solid var(--zk-green);
+        border-radius: 4px;
+        padding: 1rem;
+        margin-top: 1.5rem;
+    }
+    
+    .security-info strong {
+        color: var(--zk-green);
+    }
+    
+    .footer-message {
+        text-align: center;
+        margin-top: 2rem;
+        color: #ffffff;
+        font-size: 0.9rem;
+    }
+    
+    .footer-message a {
+        color: var(--ers-blue);
+        text-decoration: none;
+        transition: all 0.3s ease;
+    }
+    
+    .footer-message a:hover {
+        color: var(--zk-green);
+        text-shadow: 0 0 10px rgba(0, 255, 0, 0.5);
+    }
+    
+    @keyframes pulse-border {
+        0%, 100% { box-shadow: 0 0 15px rgba(0, 102, 255, 0.3); }
+        50% { box-shadow: 0 0 25px rgba(0, 102, 255, 0.6); }
+    }
+    
+    .login-card.card {
+        animation: pulse-border 3s ease-in-out infinite;
+    }
+</style>
+
+<div class="login-container">
+    <div class="card login-card">
+        <div class="login-header">
+            <div class="login-logo">🔒</div>
+            <h1 class="login-title">ERS</h1>
+            <h1 class="login-title">BIO-SUPPORT</h1>
+            <p class="login-subtitle">SECURITY MANAGEMENT</p>
+        </div>
+        
+        <div class="card-body p-4">
+            <form method="POST">
+                <input type="hidden" name="csrf_token" value="{{ csrf_token() }}"/>
+                
+                <div class="form-group-custom">
+                    <label for="username" class="form-label">
+                        <i class="fas fa-user"></i> Username
+                    </label>
+                    <input type="text" class="form-control" id="username" name="username" 
+                           placeholder="Enter your username" required minlength="3" maxlength="80">
+                </div>
+                
+                <div class="form-group-custom">
+                    <label for="password" class="form-label">
+                        <i class="fas fa-lock"></i> Password
+                    </label>
+                    <input type="password" class="form-control" id="password" name="password" 
+                           placeholder="Enter your password" required minlength="8">
+                </div>
+                
+                <button type="submit" class="btn login-btn w-100">
+                    <i class="fas fa-sign-in-alt"></i> LOGIN
+                </button>
+            </form>
+            
+            <div class="security-info">
+                <strong>🔐 Security Notice:</strong>
+                <p class="small mb-0" style="margin-top: 0.5rem;">Your credentials are encrypted and transmitted securely. All unauthorized access attempts are logged.</p>
+            </div>
+            
+            <div class="footer-message">
+                <p>For access or technical support, please contact your administrator.</p>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}

@@ -1,0 +1,193 @@
+{% extends "base.html" %}
+
+{% block title %}Manage Tickets - ERS BIO-SUPPORT{% endblock %}
+
+{% block content %}
+<style>
+    .stat-value { font-size: 2.2rem; font-weight: 900; margin: 0.5rem 0; }
+    .form-icon { color: var(--ers-blue); font-size: 1.2rem; margin-right: 0.5rem; }
+    .table-icon { color: var(--ers-blue); font-size: 1.2rem; margin-right: 0.5rem; }
+</style>
+
+<div class="container-main">
+    <div class="row mb-5">
+        <div class="col-md-8">
+            <h2><i class="fas fa-ticket-alt"></i> Manage Tickets</h2>
+            <p class="text-muted">Create and manage support tickets</p>
+        </div>
+        <div class="col-md-4 text-end">
+            {% if session.role == 'admin' %}
+            <button class="btn btn-primary btn-lg" data-bs-toggle="collapse" data-bs-target="#createFormCollapse" aria-expanded="false">
+                <i class="fas fa-plus-circle"></i> <strong>New Ticket</strong>
+            </button>
+            {% endif %}
+        </div>
+    </div>
+
+    <!-- Ticket Statistics Section -->
+    <div class="row mb-5">
+        <div class="col-md-4 mb-3">
+            <div class="card" style="border-left: 4px solid var(--biostar-red);">
+                <div class="card-body text-center">
+                    <i class="fas fa-exclamation-circle" style="font-size: 2rem; color: var(--biostar-red); margin-bottom: 0.5rem;"></i>
+                    <h6 class="card-title" style="color: var(--biostar-red);">Open Tickets</h6>
+                    <div class="stat-value" style="color: var(--biostar-red);">{% if open_count %}{{ open_count }}{% else %}0{% endif %}</div>
+                    <p class="card-text small text-muted">Awaiting action</p>
+                </div>
+            </div>
+        </div>
+        <div class="col-md-4 mb-3">
+            <div class="card" style="border-left: 4px solid var(--biostar-orange);">
+                <div class="card-body text-center">
+                    <i class="fas fa-spinner" style="font-size: 2rem; color: var(--biostar-orange); margin-bottom: 0.5rem;"></i>
+                    <h6 class="card-title" style="color: var(--biostar-orange);">In Progress</h6>
+                    <div class="stat-value" style="color: var(--biostar-orange);">{% if in_progress_count %}{{ in_progress_count }}{% else %}0{% endif %}</div>
+                    <p class="card-text small text-muted">Currently being worked on</p>
+                </div>
+            </div>
+        </div>
+        <div class="col-md-4 mb-3">
+            <div class="card" style="border-left: 4px solid var(--zk-green);">
+                <div class="card-body text-center">
+                    <i class="fas fa-check-circle" style="font-size: 2rem; color: var(--zk-green); margin-bottom: 0.5rem;"></i>
+                    <h6 class="card-title" style="color: var(--zk-green);">Resolved</h6>
+                    <div class="stat-value" style="color: var(--zk-green);">{% if resolved_count %}{{ resolved_count }}{% else %}0{% endif %}</div>
+                    <p class="card-text small text-muted">Completed tickets</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    {% if session.role == 'admin' %}
+    <div class="collapse mb-4" id="createFormCollapse">
+        <div class="card">
+            <div class="card-header bg-light" style="background: linear-gradient(90deg, rgba(0, 102, 255, 0.15), rgba(0, 255, 0, 0.1)) !important; border-bottom: 2px solid var(--ers-blue);">
+                <h5 class="card-title mb-0"><i class="fas fa-plus-circle form-icon"></i>Create New Ticket</h5>
+            </div>
+            <div class="card-body">
+                <form method="POST" class="needs-validation">
+                    <input type="hidden" name="csrf_token" value="{{ csrf_token() }}"/>
+                    <div class="row">
+                        <div class="col-md-6 mb-3">
+                            <label for="ticket_id" class="form-label"><i class="fas fa-barcode form-icon"></i>Ticket ID *</label>
+                            <input type="text" class="form-control" id="ticket_id" name="ticket_id" placeholder="e.g., TKT-001" required>
+                        </div>
+                        <div class="col-md-6 mb-3">
+                            <label for="account_id" class="form-label"><i class="fas fa-id-card form-icon"></i>Account ID *</label>
+                            <input type="text" class="form-control" id="account_id" name="account_id" required>
+                        </div>
+                    </div>
+                    <div class="mb-3">
+                        <label for="issue_description" class="form-label"><i class="fas fa-comment-alt form-icon"></i>Issue Description *</label>
+                        <textarea class="form-control" id="issue_description" name="issue_description" rows="3" required></textarea>
+                    </div>
+                    <div class="row">
+                        <div class="col-md-6 mb-3">
+                            <label for="status" class="form-label"><i class="fas fa-tasks form-icon"></i>Status</label>
+                            <select class="form-select" id="status" name="status">
+                                <option value="Open" selected>🔴 Open</option>
+                                <option value="In Progress">🟠 In Progress</option>
+                                <option value="Resolved">🟢 Resolved</option>
+                            </select>
+                        </div>
+                        <div class="col-md-6 mb-3">
+                            <label for="assigned_to" class="form-label"><i class="fas fa-user-check form-icon"></i>Assigned To</label>
+                            <input type="text" class="form-control" id="assigned_to" name="assigned_to" placeholder="e.g., John Doe">
+                        </div>
+                    </div>
+                    <div>
+                        <button type="submit" class="btn btn-success"><i class="fas fa-check"></i> Create Ticket</button>
+                        <button type="reset" class="btn btn-secondary"><i class="fas fa-redo"></i> Clear</button>
+                        <button type="button" class="btn btn-outline-secondary" data-bs-toggle="collapse" data-bs-target="#createFormCollapse"><i class="fas fa-times"></i> Cancel</button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+    {% endif %}
+
+    <div class="card">
+        <div class="card-header bg-light" style="background: linear-gradient(90deg, rgba(0, 102, 255, 0.15), rgba(0, 255, 0, 0.05)) !important; border-bottom: 2px solid var(--ers-blue);">
+            <h5 class="card-title mb-0"><i class="table-icon fas fa-list"></i>All Tickets</h5>
+        </div>
+        <div class="card-body p-0">
+            <div class="table-responsive">
+                <table class="table table-hover mb-0">
+                    <thead style="border-bottom: 2px solid var(--ers-blue);">
+                        <tr style="background: linear-gradient(90deg, rgba(0, 102, 255, 0.1), rgba(0, 255, 0, 0.05));">
+                            <th style="color: var(--ers-blue);"><i class="fas fa-barcode"></i> Ticket ID</th>
+                            <th style="color: var(--ers-blue);"><i class="fas fa-id-card"></i> Account ID</th>
+                            <th style="color: var(--ers-blue);"><i class="fas fa-comment-alt"></i> Issue Description</th>
+                            <th style="color: var(--ers-blue);"><i class="fas fa-tasks"></i> Status</th>
+                            <th style="color: var(--ers-blue);"><i class="fas fa-user-check"></i> Assigned To</th>
+                            <th style="color: var(--ers-blue);"><i class="fas fa-clock"></i> Updated</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        {% if tickets %}
+                            {% for ticket in tickets %}
+                            <tr>
+                                <td><span style="color: var(--ers-blue); font-weight: 600;">{{ ticket.ticket_id }}</span></td>
+                                <td>{{ ticket.account_id }}</td>
+                                <td>{{ ticket.issue_description[:50] }}{% if ticket.issue_description|length > 50 %}...{% endif %}</td>
+                                <td>
+                                    {% if ticket.status.lower() == 'open' %}
+                                        <span class="badge" style="background: linear-gradient(90deg, var(--biostar-red), #ff0000) !important;">🔴 {{ ticket.status }}</span>
+                                    {% elif ticket.status.lower() == 'in progress' %}
+                                        <span class="badge" style="background: linear-gradient(90deg, var(--biostar-orange), #ff8800) !important;">🟠 {{ ticket.status }}</span>
+                                    {% elif ticket.status.lower() == 'resolved' %}
+                                        <span class="badge" style="background: linear-gradient(90deg, var(--zk-green), #00cc00) !important; color: #000;">🟢 {{ ticket.status }}</span>
+                                    {% else %}
+                                        <span class="badge bg-secondary">{{ ticket.status }}</span>
+                                    {% endif %}
+                                </td>
+                                <td>
+                                    {% if ticket.assigned_to %}
+                                        {{ ticket.assigned_to }}
+                                    {% else %}
+                                        <span class="text-muted">-</span>
+                                    {% endif %}
+                                </td>
+                                <td>
+                                    {% if ticket.last_updated %}
+                                        <small>{{ ticket.last_updated }}</small>
+                                    {% else %}
+                                        <span class="text-muted">-</span>
+                                    {% endif %}
+                                </td>
+                            </tr>
+                            {% endfor %}
+                        {% else %}
+                            <tr>
+                                <td colspan="6" class="text-center text-muted py-4">
+                                    <i class="fas fa-inbox"></i> No tickets found. Create one to get started.
+                                </td>
+                            </tr>
+                        {% endif %}
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </div>
+    <div class="btn-group mb-3">
+    <a href="{{ url_for('new_client') }}" class="btn btn-success">Add New Client</a>
+    <a href="{{ url_for('download_client_template') }}" class="btn btn-info">Download Template</a>
+    <form method="POST" action="{{ url_for('upload_clients') }}" enctype="multipart/form-data" class="d-inline">
+        <input type="file" name="file" accept=".csv" required>
+        <button type="submit" class="btn btn-primary">Upload CSV</button>
+    </form>
+</div>
+    </div>
+
+    <div class="card mt-4">
+        <div class="card-header bg-light" style="background: linear-gradient(90deg, rgba(0, 102, 255, 0.15), rgba(0, 255, 0, 0.05)) !important; border-bottom: 2px solid var(--ers-blue);">
+            <h5 class="card-title mb-0"><i class="fas fa-chart-bar"></i> Ticket Statistics</h5>
+        </div>
+        <div class="card-body">
+            <p>Total Tickets: <strong>{{ total_count }}</strong></p>
+            <p>Average Resolution Time: <strong>{{ avg_resolution_time }}</strong></p>
+            <!-- Add more statistics as needed -->
+        </di
+
+</div>
+{% endblock %}

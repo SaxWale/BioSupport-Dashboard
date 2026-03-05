@@ -1,0 +1,13 @@
+{% extends "base.html" %}
+{% block content %}
+<h2>Add New Client</h2>
+<form method="POST">
+    {{ form.hidden_tag() }}
+    <div class="form-group">
+        {{ form.account_id.label }} {{ form.account_id(class="form-control") }}
+    </div>
+    <!-- repeat for all fields -->
+    <button type="submit" class="btn btn-primary">Create Client</button>
+    <a href="{{ url_for('manage_clients') }}" class="btn btn-secondary">Cancel</a>
+</form>
+{% endblock %}

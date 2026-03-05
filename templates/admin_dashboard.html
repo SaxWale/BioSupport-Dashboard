@@ -1,0 +1,322 @@
+{% extends "base.html" %}
+
+{% block title %}ERS BIO-SUPPORT Admin Dashboard{% endblock %}
+
+{% block content %}
+<style>
+    .stat-card {
+        position: relative;
+        overflow: hidden;
+    }
+    
+    .stat-card::before {
+        content: '';
+        position: absolute;
+        top: 0;
+        left: 0;
+        right: 0;
+        bottom: 0;
+        background: linear-gradient(135deg, transparent, rgba(255, 255, 255, 0.05));
+        pointer-events: none;
+    }
+    
+    .stat-value {
+        font-size: 2.5rem;
+        font-weight: 900;
+        letter-spacing: 2px;
+        margin: 0.5rem 0;
+    }
+    
+    .stat-label {
+        font-size: 0.9rem;
+        font-weight: 600;
+        letter-spacing: 1px;
+        text-transform: uppercase;
+    }
+    
+    .stat-icon {
+        font-size: 2rem;
+        margin-bottom: 0.5rem;
+    }
+    
+    .zk-device { color: var(--zk-green); }
+    .biostar-device { color: var(--biostar-red); }
+    .ers-device { color: var(--ers-blue); }
+    
+    .sop-card {
+        border-left: 4px solid var(--ers-blue);
+        transition: all 0.3s ease;
+    }
+    
+    .sop-card:hover {
+        border-left-color: var(--zk-green);
+        transform: translateX(5px);
+    }
+    
+    .sop-card .card-header {
+        background: linear-gradient(90deg, rgba(0, 102, 255, 0.15), rgba(0, 255, 0, 0.05));
+    }
+    
+    .quick-action-card {
+        position: relative;
+        transition: all 0.3s ease;
+        cursor: pointer;
+        text-decoration: none !important;
+        color: inherit !important;
+    }
+    
+    .quick-action-card:hover {
+        transform: translateY(-8px);
+        border-color: var(--zk-green) !important;
+    }
+    
+    .quick-action-icon {
+        font-size: 2.5rem;
+        margin-bottom: 1rem;
+    }
+    
+    .device-table {
+        font-size: 0.95rem;
+    }
+    
+    .device-table td {
+        vertical-align: middle;
+        padding: 1rem;
+        border-bottom: 1px solid rgba(0, 102, 255, 0.2);
+    }
+    
+    .device-name-zk { color: var(--zk-green); font-weight: 600; }
+    .device-name-biostar { color: var(--biostar-red); font-weight: 600; }
+    .device-name-general { color: var(--ers-blue); font-weight: 600; }
+</style>
+
+<div class="container-main">
+    <div class="row mb-5">
+        <div class="col-md-12">
+            <div style="background: linear-gradient(90deg, var(--ers-blue), var(--zk-green)); padding: 2px; border-radius: 8px; margin-bottom: 2rem;">
+                <div style="background: #0a0e27; padding: 2rem; border-radius: 6px;">
+                    <h2 style="margin: 0; color: var(--ers-blue);">🔒 ERS BIO-SUPPORT</h2>
+                    <p class="text-muted" style="margin: 0.5rem 0 0 0;">Welcome back, <strong>{{ user.username }}</strong></p>
+                    <small style="color: var(--zk-green);">System Administrator • Full Access</small>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Device Status Overview -->
+    <div class="row mb-5">
+        <div class="col-md-12">
+            <h4 class="mb-4" style="color: var(--ers-blue);"><i class="fas fa-server"></i> Device Status Overview</h4>
+            <div class="row">
+                <div class="col-md-6 col-lg-3 mb-3">
+                    <div class="card stat-card">
+                        <div class="card-body text-center">
+                            <div class="stat-icon zk-device"><i class="fas fa-check-circle"></i></div>
+                            <div class="stat-value zk-device">12</div>
+                            <div class="stat-label">Connected Devices</div>
+                            <p class="text-muted small mb-0">All systems operational</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-3 mb-3">
+                    <div class="card stat-card">
+                        <div class="card-body text-center">
+                            <div class="stat-icon biostar-device"><i class="fas fa-times-circle"></i></div>
+                            <div class="stat-value biostar-device">2</div>
+                            <div class="stat-label">Offline Devices</div>
+                            <p class="text-muted small mb-0">Requires attention</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-3 mb-3">
+                    <div class="card stat-card">
+                        <div class="card-body text-center">
+                            <div class="stat-icon ers-device"><i class="fas fa-lock"></i></div>
+                            <div class="stat-value ers-device">10</div>
+                            <div class="stat-label">Warranties Valid</div>
+                            <p class="text-muted small mb-0">Active coverage</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-3 mb-3">
+                    <div class="card stat-card">
+                        <div class="card-body text-center">
+                            <div class="stat-icon" style="color: var(--biostar-orange);"><i class="fas fa-exclamation-triangle"></i></div>
+                            <div class="stat-value" style="color: var(--biostar-orange);">4</div>
+                            <div class="stat-label">Expired/Expiring</div>
+                            <p class="text-muted small mb-0">Review soon</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Warranty & Maintenance Status -->
+    <div class="row mb-5">
+        <div class="col-md-12">
+            <h4 class="mb-4" style="color: var(--ers-blue);"><i class="fas fa-heartbeat"></i> Warranty & Maintenance Status</h4>
+            <div class="card">
+                <div class="table-responsive">
+                    <table class="table table-hover device-table mb-0">
+                        <thead>
+                            <tr style="border-bottom: 2px solid var(--ers-blue);">
+                                <th style="color: var(--ers-blue);">Device/Account</th>
+                                <th style="color: var(--ers-blue);">Status</th>
+                                <th style="color: var(--ers-blue);">Warranty Expiry</th>
+                                <th style="color: var(--ers-blue);">Last Activity</th>
+                                <th style="color: var(--ers-blue);">Action</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td><span class="device-name-zk">🟢 Account-001</span><br><small class="text-muted">ZKTeco Biometric System</small></td>
+                                <td><span class="badge bg-success" style="background: linear-gradient(90deg, var(--zk-green), #00cc00) !important; color: #000;">Online</span></td>
+                                <td><small>2026-12-31</small></td>
+                                <td><small>2 hours ago</small></td>
+                                <td><button class="btn btn-sm btn-outline-primary">View</button></td>
+                            </tr>
+                            <tr>
+                                <td><span class="device-name-biostar">🔴 Account-002</span><br><small class="text-muted">BIOSTAR Access Control</small></td>
+                                <td><span class="badge bg-success" style="background: linear-gradient(90deg, var(--zk-green), #00cc00) !important; color: #000;">Online</span></td>
+                                <td><small>2025-06-30</small></td>
+                                <td><small>30 minutes ago</small></td>
+                                <td><button class="btn btn-sm btn-outline-primary">View</button></td>
+                            </tr>
+                            <tr>
+                                <td><span class="device-name-biostar">🔴 Account-003</span><br><small class="text-muted">BIOSTAR Video Surveillance</small></td>
+                                <td><span class="badge bg-danger" style="background: linear-gradient(90deg, var(--biostar-red), #ff0000) !important;">Offline</span></td>
+                                <td><small>2025-03-15</small></td>
+                                <td><small>12 hours ago</small></td>
+                                <td><button class="btn btn-sm" style="color: var(--biostar-red); border-color: var(--biostar-red);">Investigate</button></td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Device Offline SOPs -->
+    <div class="row mb-5">
+        <div class="col-md-12">
+            <h4 class="mb-4" style="color: var(--ers-blue);"><i class="fas fa-tools"></i> Device Offline - Troubleshooting SOPs</h4>
+            <div class="row">
+                <div class="col-lg-6 mb-3">
+                    <div class="card sop-card">
+                        <div class="card-header">
+                            <h6 class="card-title mb-0 zk-device"><i class="fas fa-network-wired"></i> Network Connectivity Checks</h6>
+                        </div>
+                        <div class="card-body">
+                            <ol class="small mb-0">
+                                <li>Verify physical network cable connection</li>
+                                <li>Check device IP address configuration</li>
+                                <li>Ping device from management station</li>
+                                <li>Verify firewall rules allow communication</li>
+                                <li>Check for DHCP/static IP conflicts</li>
+                                <li>Review device network logs</li>
+                            </ol>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-6 mb-3">
+                    <div class="card sop-card">
+                        <div class="card-header">
+                            <h6 class="card-title mb-0 biostar-device"><i class="fas fa-bolt"></i> Power & Hardware Checks</h6>
+                        </div>
+                        <div class="card-body">
+                            <ol class="small mb-0">
+                                <li>Verify device power supply is connected</li>
+                                <li>Check power LED indicators</li>
+                                <li>Inspect for loose connections or damage</li>
+                                <li>Verify UPS status if applicable</li>
+                                <li>Check device firmware version</li>
+                                <li>Perform device restart if needed</li>
+                            </ol>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-6 mb-3">
+                    <div class="card sop-card">
+                        <div class="card-header">
+                            <h6 class="card-title mb-0 ers-device"><i class="fas fa-cogs"></i> Software & Configuration</h6>
+                        </div>
+                        <div class="card-body">
+                            <ol class="small mb-0">
+                                <li>Check device system logs for errors</li>
+                                <li>Verify application services are running</li>
+                                <li>Validate configuration file integrity</li>
+                                <li>Check system resource usage (CPU, Memory)</li>
+                                <li>Verify database connectivity</li>
+                                <li>Perform software update if available</li>
+                            </ol>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-6 mb-3">
+                    <div class="card sop-card">
+                        <div class="card-header">
+                            <h6 class="card-title mb-0" style="color: var(--biostar-orange);"><i class="fas fa-clipboard-list"></i> Escalation Procedures</h6>
+                        </div>
+                        <div class="card-body">
+                            <ol class="small mb-0">
+                                <li>Document all troubleshooting steps taken</li>
+                                <li>Collect system logs and error messages</li>
+                                <li>Create support ticket with all details</li>
+                                <li>Contact vendor support if applicable</li>
+                                <li>Schedule on-site visit if needed</li>
+                                <li>Update warranty/maintenance records</li>
+                            </ol>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Quick Actions -->
+    <div class="row">
+        <div class="col-md-12">
+            <h4 class="mb-4" style="color: var(--ers-blue);"><i class="fas fa-lightning-bolt"></i> Quick Actions</h4>
+            <div class="row">
+                <div class="col-md-6 col-lg-3 mb-3">
+                    <a href="{{ url_for('manage_clients') }}" class="card quick-action-card" style="border-left: 4px solid var(--zk-green);">
+                        <div class="card-body text-center">
+                            <div class="quick-action-icon zk-device"><i class="fas fa-laptop"></i></div>
+                            <h5 class="card-title">Manage Clients</h5>
+                            <p class="card-text text-muted small">View and manage client accounts</p>
+                        </div>
+                    </a>
+                </div>
+                <div class="col-md-6 col-lg-3 mb-3">
+                    <a href="{{ url_for('manage_tickets') }}" class="card quick-action-card" style="border-left: 4px solid var(--ers-blue);">
+                        <div class="card-body text-center">
+                            <div class="quick-action-icon ers-device"><i class="fas fa-ticket-alt"></i></div>
+                            <h5 class="card-title">Manage Tickets</h5>
+                            <p class="card-text text-muted small">View and manage support tickets</p>
+                        </div>
+                    </a>
+                </div>
+                <div class="col-md-6 col-lg-3 mb-3">
+                    <a href="{{ url_for('add_information') }}" class="card quick-action-card" style="border-left: 4px solid var(--biostar-orange);">
+                        <div class="card-body text-center">
+                            <div class="quick-action-icon" style="color: var(--biostar-orange);"><i class="fas fa-info-circle"></i></div>
+                            <h5 class="card-title">Add Information</h5>
+                            <p class="card-text text-muted small">Add new information or documentation</p>
+                        </div>
+                    </a>
+                </div>
+                <div class="col-md-6 col-lg-3 mb-3">
+                    <a href="{{ url_for('launch_dashboard') }}" class="card quick-action-card" style="border-left: 4px solid var(--biostar-red);">
+                        <div class="card-body text-center">
+                            <div class="quick-action-icon biostar-device"><i class="fas fa-desktop"></i></div>
+                            <h5 class="card-title">PyQt Dashboard</h5>
+                            <p class="card-text text-muted small">Launch desktop client</p>
+                        </div>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}

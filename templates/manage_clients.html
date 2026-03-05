@@ -1,0 +1,130 @@
+{% extends "base.html" %}
+
+{% block title %}Manage Clients - ERS BIO-SUPPORT{% endblock %}
+
+{% block content %}
+<style>
+    .form-icon { color: var(--zk-green); font-size: 1.2rem; margin-right: 0.5rem; }
+    .table-icon { color: var(--ers-blue); font-size: 1.2rem; margin-right: 0.5rem; }
+</style>
+
+<div class="container-main">
+    <div class="row mb-5">
+        <div class="col-md-8">
+            <h2><i class="fas fa-laptop"></i> Manage Clients</h2>
+            <p class="text-muted">Create and manage biometric client accounts</p>
+        </div>
+        <div class="col-md-4 text-end">
+            {% if session.role == 'admin' %}
+            <button class="btn btn-primary btn-lg" data-bs-toggle="collapse" data-bs-target="#createFormCollapse" aria-expanded="false">
+                <i class="fas fa-plus-circle"></i> <strong>New Client</strong>
+            </button>
+            {% endif %}
+        </div>
+    </div>
+
+    {% if session.role == 'admin' %}
+    <div class="collapse mb-4" id="createFormCollapse">
+        <div class="card">
+            <div class="card-header bg-light" style="background: linear-gradient(90deg, rgba(0, 255, 0, 0.15), rgba(0, 102, 255, 0.1)) !important; border-bottom: 2px solid var(--zk-green);">
+                <h5 class="card-title mb-0"><i class="fas fa-plus-circle form-icon"></i>Create New Client</h5>
+            </div>
+            <div class="card-body">
+                <form method="POST" class="needs-validation">
+                    <input type="hidden" name="csrf_token" value="{{ csrf_token() }}"/>
+                    <div class="row">
+                        <div class="col-md-6 mb-3">
+                            <label for="account_id" class="form-label"><i class="fas fa-id-card form-icon"></i>Account ID *</label>
+                            <input type="text" class="form-control" id="account_id" name="account_id" required>
+                        </div>
+                        <div class="col-md-6 mb-3">
+                            <label for="account_name" class="form-label"><i class="fas fa-briefcase form-icon"></i>Account Name *</label>
+                            <input type="text" class="form-control" id="account_name" name="account_name" required>
+                        </div>
+                    </div>
+                    <div class="row">
+                        <div class="col-md-6 mb-3">
+                            <label for="server_address" class="form-label"><i class="fas fa-server form-icon"></i>Server Address</label>
+                            <input type="text" class="form-control" id="server_address" name="server_address" placeholder="e.g., 192.168.1.100">
+                        </div>
+                        <div class="col-md-6 mb-3">
+                            <label for="remote_details" class="form-label"><i class="fas fa-link form-icon"></i>Remote Details</label>
+                            <input type="text" class="form-control" id="remote_details" name="remote_details" placeholder="e.g., RDP port 3389">
+                        </div>
+                    </div>
+                    <div class="mb-3">
+                        <label for="notes" class="form-label"><i class="fas fa-sticky-note form-icon"></i>Notes</label>
+                        <textarea class="form-control" id="notes" name="notes" rows="3"></textarea>
+                    </div>
+                    <div>
+                        <button type="submit" class="btn btn-success"><i class="fas fa-check"></i> Create Client</button>
+                        <button type="reset" class="btn btn-secondary"><i class="fas fa-redo"></i> Clear</button>
+                        <button type="button" class="btn btn-outline-secondary" data-bs-toggle="collapse" data-bs-target="#createFormCollapse"><i class="fas fa-times"></i> Cancel</button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+    {% endif %}
+
+    <div class="card">
+        <div class="card-header bg-light" style="background: linear-gradient(90deg, rgba(0, 102, 255, 0.15), rgba(0, 255, 0, 0.05)) !important; border-bottom: 2px solid var(--ers-blue);">
+            <h5 class="card-title mb-0"><i class="table-icon fas fa-list"></i>All Clients</h5>
+        </div>
+        <div class="card-body p-0">
+            <div class="table-responsive">
+                <table class="table table-hover mb-0">
+                    <thead style="border-bottom: 2px solid var(--ers-blue);">
+                        <tr style="background: linear-gradient(90deg, rgba(0, 102, 255, 0.1), rgba(0, 255, 0, 0.05));">
+                            <th style="color: var(--ers-blue);"><i class="fas fa-id-card"></i> Account ID</th>
+                            <th style="color: var(--ers-blue);"><i class="fas fa-briefcase"></i> Account Name</th>
+                            <th style="color: var(--ers-blue);"><i class="fas fa-server"></i> Server Address</th>
+                            <th style="color: var(--ers-blue);"><i class="fas fa-sticky-note"></i> Notes</th>
+                            <th style="color: var(--ers-blue);">Actions</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        {% if clients %}
+                            {% for client in clients %}
+                            <tr>
+                                <td><span style="color: var(--zk-green); font-weight: 600;">{{ client.account_id }}</span></td>
+                                <td>{{ client.account_name }}</td>
+                                <td>
+                                    {% if client.server_address %}
+                                        <code>{{ client.server_address }}</code>
+                                    {% else %}
+                                        <span class="text-muted">-</span>
+                                    {% endif %}
+                                </td>
+                                <td>
+                                    {% if client.notes %}
+                                        {{ client.notes[:50] }}{% if client.notes|length > 50 %}...{% endif %}
+                                    {% else %}
+                                        <span class="text-muted">-</span>
+                                    {% endif %}
+                                </td>
+                                <td><button class="btn btn-sm btn-outline-primary"><i class="fas fa-edit"></i> Edit</button></td>
+                            </tr>
+                            {% endfor %}
+                        {% else %}
+                            <tr>
+                                <td colspan="5" class="text-center text-muted py-4">
+                                    <i class="fas fa-inbox"></i> No clients found. Create one to get started.
+                                </td>
+                            </tr>
+                        {% endif %}
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </div>
+    <div class="btn-group mb-3">
+    <a href="{{ url_for('new_client') }}" class="btn btn-success">Add New Client</a>
+    <a href="{{ url_for('download_client_template') }}" class="btn btn-info">Download Template</a>
+    <form method="POST" action="{{ url_for('upload_clients') }}" enctype="multipart/form-data" class="d-inline">
+        <input type="file" name="file" accept=".csv" required>
+        <button type="submit" class="btn btn-primary">Upload CSV</button>
+    </form>
+</div>
+</div>
+{% endblock %}

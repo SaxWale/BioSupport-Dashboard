@@ -1,0 +1,20 @@
+{% extends "base.html" %}
+
+{% block title %}Import Users - Biosupport Clients{% endblock %}
+
+{% block content %}
+<div class="row">
+    <div class="col-md-8">
+        <h2>Import Users from CSV</h2>
+        <p class="text-muted">Upload a CSV with headers: <strong>username,email,password,role</strong>.</p>
+        <form method="POST" enctype="multipart/form-data">
+            <input type="hidden" name="csrf_token" value="{{ csrf_token() }}"/>
+            <div class="mb-3">
+                <input type="file" name="file" accept=".csv" class="form-control" required />
+            </div>
+            <button class="btn btn-primary">Upload and Import</button>
+            <a href="{{ url_for('manage_users') }}" class="btn btn-secondary ms-2">Cancel</a>
+        </form>
+    </div>
+</div>
+{% endblock %}

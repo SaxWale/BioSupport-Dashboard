@@ -1,0 +1,613 @@
+2026-02-15 16:38:37,987 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.50.137:5000
+2026-02-15 16:38:37,987 - INFO - [33mPress CTRL+C to quit[0m
+2026-02-15 16:38:37,997 - INFO -  * Restarting with stat
+2026-02-15 16:38:38,825 - WARNING -  * Debugger is active!
+2026-02-15 16:38:38,829 - INFO -  * Debugger PIN: 395-685-453
+2026-02-15 16:38:47,025 - INFO -  * Detected change in 'F:\\swart harddrive\\code\\Biosupport Clients\\create_test_users.py', reloading
+2026-02-15 16:38:47,130 - INFO -  * Restarting with stat
+2026-02-15 16:38:47,814 - WARNING -  * Debugger is active!
+2026-02-15 16:38:47,817 - INFO -  * Debugger PIN: 395-685-453
+2026-02-15 16:46:41,865 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.50.137:5000
+2026-02-15 16:46:41,865 - INFO - [33mPress CTRL+C to quit[0m
+2026-02-15 16:46:41,866 - INFO -  * Restarting with stat
+2026-02-15 16:46:42,478 - WARNING -  * Debugger is active!
+2026-02-15 16:46:42,481 - INFO -  * Debugger PIN: 395-685-453
+2026-02-15 16:46:57,036 - INFO - 127.0.0.1 - - [15/Feb/2026 16:46:57] "GET /login HTTP/1.1" 200 -
+2026-02-15 16:47:44,068 - INFO - The CSRF token is missing.
+2026-02-15 16:47:44,069 - INFO - 127.0.0.1 - - [15/Feb/2026 16:47:44] "[31m[1mPOST /login HTTP/1.1[0m" 400 -
+2026-02-15 16:47:47,711 - INFO - The CSRF token is missing.
+2026-02-15 16:47:47,712 - INFO - 127.0.0.1 - - [15/Feb/2026 16:47:47] "[31m[1mPOST /login HTTP/1.1[0m" 400 -
+2026-02-15 16:47:48,905 - INFO - 127.0.0.1 - - [15/Feb/2026 16:47:48] "GET /login HTTP/1.1" 200 -
+2026-02-15 16:47:59,702 - INFO - The CSRF token is missing.
+2026-02-15 16:47:59,702 - INFO - 127.0.0.1 - - [15/Feb/2026 16:47:59] "[31m[1mPOST /login HTTP/1.1[0m" 400 -
+2026-02-15 16:48:49,741 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.50.137:5000
+2026-02-15 16:48:49,741 - INFO - [33mPress CTRL+C to quit[0m
+2026-02-15 16:48:49,742 - INFO -  * Restarting with stat
+2026-02-15 16:48:50,333 - WARNING -  * Debugger is active!
+2026-02-15 16:48:50,335 - INFO -  * Debugger PIN: 395-685-453
+2026-02-15 16:49:02,102 - INFO - The CSRF token is missing.
+2026-02-15 16:49:02,102 - INFO - 127.0.0.1 - - [15/Feb/2026 16:49:02] "[31m[1mPOST /login HTTP/1.1[0m" 400 -
+2026-02-15 16:49:05,738 - INFO - 127.0.0.1 - - [15/Feb/2026 16:49:05] "[32mGET / HTTP/1.1[0m" 302 -
+2026-02-15 16:49:05,768 - INFO - 127.0.0.1 - - [15/Feb/2026 16:49:05] "GET /login HTTP/1.1" 200 -
+2026-02-15 16:49:26,521 - INFO - LOGIN_SUCCESS - authentication - User: 1 - IP: 127.0.0.1
+2026-02-15 16:49:26,523 - INFO - 127.0.0.1 - - [15/Feb/2026 16:49:26] "[32mPOST /login HTTP/1.1[0m" 302 -
+2026-02-15 16:49:26,545 - INFO - 127.0.0.1 - - [15/Feb/2026 16:49:26] "GET /dashboard HTTP/1.1" 200 -
+2026-02-15 16:49:30,865 - INFO - 127.0.0.1 - - [15/Feb/2026 16:49:30] "GET /users HTTP/1.1" 200 -
+2026-02-15 16:49:39,585 - INFO - The CSRF token is missing.
+2026-02-15 16:49:39,585 - INFO - 127.0.0.1 - - [15/Feb/2026 16:49:39] "[31m[1mPOST /delete-user/2 HTTP/1.1[0m" 400 -
+2026-02-15 16:49:44,052 - INFO - The CSRF token is missing.
+2026-02-15 16:49:44,052 - INFO - 127.0.0.1 - - [15/Feb/2026 16:49:44] "[31m[1mPOST /delete-user/2 HTTP/1.1[0m" 400 -
+2026-02-15 16:49:50,675 - INFO - The CSRF token is missing.
+2026-02-15 16:49:50,676 - INFO - 127.0.0.1 - - [15/Feb/2026 16:49:50] "[31m[1mPOST /delete-user/2 HTTP/1.1[0m" 400 -
+2026-02-15 16:50:50,255 - INFO - The CSRF token is missing.
+2026-02-15 16:50:50,256 - INFO - 127.0.0.1 - - [15/Feb/2026 16:50:50] "[31m[1mPOST /delete-user/2 HTTP/1.1[0m" 400 -
+2026-02-15 16:50:53,844 - INFO - The CSRF token is missing.
+2026-02-15 16:50:53,845 - INFO - 127.0.0.1 - - [15/Feb/2026 16:50:53] "[31m[1mPOST /delete-user/2 HTTP/1.1[0m" 400 -
+2026-02-15 16:51:03,854 - INFO - 127.0.0.1 - - [15/Feb/2026 16:51:03] "[32mGET / HTTP/1.1[0m" 302 -
+2026-02-15 16:51:03,867 - INFO - 127.0.0.1 - - [15/Feb/2026 16:51:03] "GET /dashboard HTTP/1.1" 200 -
+2026-02-15 16:51:05,489 - INFO - 127.0.0.1 - - [15/Feb/2026 16:51:05] "GET /users HTTP/1.1" 200 -
+2026-02-15 16:51:07,317 - INFO - USER_DELETED - user - User: 1 - IP: 127.0.0.1
+2026-02-15 16:51:07,318 - INFO - 127.0.0.1 - - [15/Feb/2026 16:51:07] "[32mPOST /delete-user/2 HTTP/1.1[0m" 302 -
+2026-02-15 16:51:07,599 - INFO - 127.0.0.1 - - [15/Feb/2026 16:51:07] "GET /users HTTP/1.1" 200 -
+2026-02-15 16:51:10,906 - INFO - 127.0.0.1 - - [15/Feb/2026 16:51:10] "GET /biostar-accounts HTTP/1.1" 200 -
+2026-02-15 16:51:11,730 - INFO - 127.0.0.1 - - [15/Feb/2026 16:51:11] "GET /add-biostar-account HTTP/1.1" 200 -
+2026-02-15 16:51:17,322 - INFO - The CSRF token is missing.
+2026-02-15 16:51:17,323 - INFO - 127.0.0.1 - - [15/Feb/2026 16:51:17] "[31m[1mPOST /add-biostar-account HTTP/1.1[0m" 400 -
+2026-02-15 16:51:19,144 - INFO - 127.0.0.1 - - [15/Feb/2026 16:51:19] "GET /add-biostar-account HTTP/1.1" 200 -
+2026-02-15 16:53:15,150 - INFO - 127.0.0.1 - - [15/Feb/2026 16:53:15] "[32mGET / HTTP/1.1[0m" 302 -
+2026-02-15 16:53:15,177 - INFO - 127.0.0.1 - - [15/Feb/2026 16:53:15] "GET /dashboard HTTP/1.1" 200 -
+2026-02-15 16:53:17,228 - INFO - 127.0.0.1 - - [15/Feb/2026 16:53:17] "[32mGET /logout HTTP/1.1[0m" 302 -
+2026-02-15 16:53:17,539 - INFO - 127.0.0.1 - - [15/Feb/2026 16:53:17] "GET /login HTTP/1.1" 200 -
+2026-02-15 16:53:25,268 - INFO - LOGIN_SUCCESS - authentication - User: 1 - IP: 127.0.0.1
+2026-02-15 16:53:25,269 - INFO - 127.0.0.1 - - [15/Feb/2026 16:53:25] "[32mPOST /login HTTP/1.1[0m" 302 -
+2026-02-15 16:53:25,277 - INFO - 127.0.0.1 - - [15/Feb/2026 16:53:25] "GET /dashboard HTTP/1.1" 200 -
+2026-02-15 16:53:27,281 - INFO - 127.0.0.1 - - [15/Feb/2026 16:53:27] "GET /biostar-accounts HTTP/1.1" 200 -
+2026-02-15 16:53:28,544 - INFO - 127.0.0.1 - - [15/Feb/2026 16:53:28] "GET /add-biostar-account HTTP/1.1" 200 -
+2026-02-15 16:53:33,023 - INFO - 127.0.0.1 - - [15/Feb/2026 16:53:33] "[32mPOST /add-biostar-account HTTP/1.1[0m" 302 -
+2026-02-15 16:53:33,308 - INFO - 127.0.0.1 - - [15/Feb/2026 16:53:33] "GET /biostar-accounts HTTP/1.1" 200 -
+2026-02-15 16:53:35,888 - INFO - 127.0.0.1 - - [15/Feb/2026 16:53:35] "GET /dashboard HTTP/1.1" 200 -
+2026-02-15 16:53:37,413 - INFO - 127.0.0.1 - - [15/Feb/2026 16:53:37] "GET /biostar-accounts HTTP/1.1" 200 -
+2026-02-15 16:53:39,769 - INFO - 127.0.0.1 - - [15/Feb/2026 16:53:39] "GET /edit-biostar-account/1 HTTP/1.1" 200 -
+2026-02-15 16:53:42,500 - INFO - 127.0.0.1 - - [15/Feb/2026 16:53:42] "GET /biostar-accounts HTTP/1.1" 200 -
+2026-02-15 16:53:44,297 - INFO - 127.0.0.1 - - [15/Feb/2026 16:53:44] "GET /users HTTP/1.1" 200 -
+2026-02-15 16:53:45,464 - INFO - 127.0.0.1 - - [15/Feb/2026 16:53:45] "GET /users HTTP/1.1" 200 -
+2026-02-15 16:54:45,424 - INFO -  * Detected change in 'f:\\swart harddrive\\code\\Biosupport Clients\\main.py', reloading
+2026-02-15 16:54:45,562 - INFO -  * Restarting with stat
+2026-02-15 16:54:46,259 - WARNING -  * Debugger is active!
+2026-02-15 16:54:46,262 - INFO -  * Debugger PIN: 395-685-453
+2026-02-15 16:54:53,447 - INFO -  * Detected change in 'f:\\swart harddrive\\code\\Biosupport Clients\\main.py', reloading
+2026-02-15 16:54:53,571 - INFO -  * Restarting with stat
+2026-02-15 16:54:54,262 - WARNING -  * Debugger is active!
+2026-02-15 16:54:54,264 - INFO -  * Debugger PIN: 395-685-453
+2026-02-15 16:58:48,221 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.50.137:5000
+2026-02-15 16:58:48,221 - INFO - [33mPress CTRL+C to quit[0m
+2026-02-15 16:58:48,222 - INFO -  * Restarting with stat
+2026-02-15 16:58:48,906 - WARNING -  * Debugger is active!
+2026-02-15 16:58:48,910 - INFO -  * Debugger PIN: 395-685-453
+2026-02-15 16:59:47,217 - INFO - The CSRF token is missing.
+2026-02-15 17:00:17,182 - INFO - LOGIN_SUCCESS - authentication - User: 1 - IP: 127.0.0.1
+2026-02-15 17:00:17,518 - INFO - USER_CREATED - user - User: 1 - IP: 127.0.0.1
+2026-02-15 17:00:17,872 - INFO - USER_UPDATED - user - User: 1 - IP: 127.0.0.1
+2026-02-15 17:00:18,167 - INFO - LOGIN_SUCCESS - authentication - User: 2 - IP: 127.0.0.1
+2026-02-15 17:01:34,866 - INFO - LOGIN_SUCCESS - authentication - User: 1 - IP: 127.0.0.1
+2026-02-15 17:01:35,173 - INFO - USER_UPDATED - user - User: 1 - IP: 127.0.0.1
+2026-02-15 17:01:35,452 - INFO - LOGIN_SUCCESS - authentication - User: 2 - IP: 127.0.0.1
+2026-02-15 17:07:51,465 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.50.137:5000
+2026-02-15 17:07:51,465 - INFO - [33mPress CTRL+C to quit[0m
+2026-02-15 17:07:51,466 - INFO -  * Restarting with stat
+2026-02-15 17:07:52,072 - WARNING -  * Debugger is active!
+2026-02-15 17:07:52,075 - INFO -  * Debugger PIN: 395-685-453
+2026-02-15 17:07:55,866 - INFO - 127.0.0.1 - - [15/Feb/2026 17:07:55] "[32mGET /logout HTTP/1.1[0m" 302 -
+2026-02-15 17:07:55,936 - INFO - 127.0.0.1 - - [15/Feb/2026 17:07:55] "GET /login HTTP/1.1" 200 -
+2026-02-15 17:07:56,909 - INFO - 127.0.0.1 - - [15/Feb/2026 17:07:56] "GET /login HTTP/1.1" 200 -
+2026-02-15 17:08:05,444 - INFO - LOGIN_FAILED - authentication - User: None - IP: 127.0.0.1
+2026-02-15 17:08:05,445 - INFO - 127.0.0.1 - - [15/Feb/2026 17:08:05] "POST /login HTTP/1.1" 200 -
+2026-02-15 17:08:13,729 - INFO - LOGIN_SUCCESS - authentication - User: 1 - IP: 127.0.0.1
+2026-02-15 17:08:13,731 - INFO - 127.0.0.1 - - [15/Feb/2026 17:08:13] "[32mPOST /login HTTP/1.1[0m" 302 -
+2026-02-15 17:08:13,779 - INFO - 127.0.0.1 - - [15/Feb/2026 17:08:13] "GET /dashboard HTTP/1.1" 200 -
+2026-02-15 17:08:17,173 - INFO - 127.0.0.1 - - [15/Feb/2026 17:08:17] "GET /users HTTP/1.1" 200 -
+2026-02-15 17:08:18,927 - INFO - 127.0.0.1 - - [15/Feb/2026 17:08:18] "GET /add-user HTTP/1.1" 200 -
+2026-02-15 17:08:38,517 - INFO - 127.0.0.1 - - [15/Feb/2026 17:08:38] "POST /add-user HTTP/1.1" 200 -
+2026-02-15 17:08:50,694 - INFO - 127.0.0.1 - - [15/Feb/2026 17:08:50] "[32mGET / HTTP/1.1[0m" 302 -
+2026-02-15 17:08:50,708 - INFO - 127.0.0.1 - - [15/Feb/2026 17:08:50] "GET /dashboard HTTP/1.1" 200 -
+2026-02-15 17:08:52,484 - INFO - 127.0.0.1 - - [15/Feb/2026 17:08:52] "[32mGET /logout HTTP/1.1[0m" 302 -
+2026-02-15 17:08:52,795 - INFO - 127.0.0.1 - - [15/Feb/2026 17:08:52] "GET /login HTTP/1.1" 200 -
+2026-02-15 17:09:01,492 - INFO - LOGIN_FAILED - authentication - User: None - IP: 127.0.0.1
+2026-02-15 17:09:01,493 - INFO - 127.0.0.1 - - [15/Feb/2026 17:09:01] "POST /login HTTP/1.1" 200 -
+2026-02-15 17:09:06,098 - INFO - 127.0.0.1 - - [15/Feb/2026 17:09:06] "[32mGET /users HTTP/1.1[0m" 302 -
+2026-02-15 17:09:06,105 - INFO - 127.0.0.1 - - [15/Feb/2026 17:09:06] "GET /login HTTP/1.1" 200 -
+2026-02-15 17:09:18,160 - INFO - LOGIN_FAILED - authentication - User: None - IP: 127.0.0.1
+2026-02-15 17:09:18,161 - INFO - 127.0.0.1 - - [15/Feb/2026 17:09:18] "POST /login HTTP/1.1" 200 -
+2026-02-15 17:09:27,341 - INFO - LOGIN_FAILED - authentication - User: None - IP: 127.0.0.1
+2026-02-15 17:09:27,342 - INFO - 127.0.0.1 - - [15/Feb/2026 17:09:27] "POST /login HTTP/1.1" 200 -
+2026-02-15 17:09:35,324 - INFO - LOGIN_SUCCESS - authentication - User: 1 - IP: 127.0.0.1
+2026-02-15 17:09:35,325 - INFO - 127.0.0.1 - - [15/Feb/2026 17:09:35] "[32mPOST /login HTTP/1.1[0m" 302 -
+2026-02-15 17:09:35,363 - INFO - 127.0.0.1 - - [15/Feb/2026 17:09:35] "GET /dashboard HTTP/1.1" 200 -
+2026-02-15 17:09:37,245 - INFO - 127.0.0.1 - - [15/Feb/2026 17:09:37] "GET /users HTTP/1.1" 200 -
+2026-02-15 17:09:52,811 - INFO - 127.0.0.1 - - [15/Feb/2026 17:09:52] "GET /edit-user/2 HTTP/1.1" 200 -
+2026-02-15 17:10:05,318 - INFO - LOGIN_FAILED - authentication - User: None - IP: 127.0.0.1
+2026-02-15 17:10:05,319 - INFO - 127.0.0.1 - - [15/Feb/2026 17:10:05] "POST /login HTTP/1.1" 200 -
+2026-02-15 17:10:16,429 - INFO - 127.0.0.1 - - [15/Feb/2026 17:10:16] "POST /edit-user/2 HTTP/1.1" 200 -
+2026-02-15 17:10:30,960 - INFO - USER_UPDATED - user - User: 1 - IP: 127.0.0.1
+2026-02-15 17:10:30,961 - INFO - 127.0.0.1 - - [15/Feb/2026 17:10:30] "[32mPOST /edit-user/2 HTTP/1.1[0m" 302 -
+2026-02-15 17:10:31,257 - INFO - 127.0.0.1 - - [15/Feb/2026 17:10:31] "GET /users HTTP/1.1" 200 -
+2026-02-15 17:10:39,984 - INFO - LOGIN_FAILED - authentication - User: None - IP: 127.0.0.1
+2026-02-15 17:10:39,985 - INFO - 127.0.0.1 - - [15/Feb/2026 17:10:39] "POST /login HTTP/1.1" 200 -
+2026-02-15 17:10:44,300 - INFO - 127.0.0.1 - - [15/Feb/2026 17:10:44] "GET /edit-user/2 HTTP/1.1" 200 -
+2026-02-15 17:11:02,040 - INFO - USER_UPDATED - user - User: 1 - IP: 127.0.0.1
+2026-02-15 17:11:02,041 - INFO - 127.0.0.1 - - [15/Feb/2026 17:11:02] "[32mPOST /edit-user/2 HTTP/1.1[0m" 302 -
+2026-02-15 17:11:02,048 - INFO - 127.0.0.1 - - [15/Feb/2026 17:11:02] "GET /users HTTP/1.1" 200 -
+2026-02-15 17:11:14,800 - INFO - LOGIN_SUCCESS - authentication - User: 2 - IP: 127.0.0.1
+2026-02-15 17:11:14,801 - INFO - 127.0.0.1 - - [15/Feb/2026 17:11:14] "[32mPOST /login HTTP/1.1[0m" 302 -
+2026-02-15 17:11:14,809 - INFO - 127.0.0.1 - - [15/Feb/2026 17:11:14] "GET /dashboard HTTP/1.1" 200 -
+2026-02-15 17:11:17,447 - INFO - 127.0.0.1 - - [15/Feb/2026 17:11:17] "GET /biostar-accounts HTTP/1.1" 200 -
+2026-02-15 17:11:18,855 - INFO - UNAUTHORIZED_ACCESS_ATTEMPT - admin_route - User: None - IP: 127.0.0.1
+2026-02-15 17:11:18,856 - INFO - 127.0.0.1 - - [15/Feb/2026 17:11:18] "[32mGET /edit-biostar-account/1 HTTP/1.1[0m" 302 -
+2026-02-15 17:11:19,148 - INFO - 127.0.0.1 - - [15/Feb/2026 17:11:19] "GET /dashboard HTTP/1.1" 200 -
+2026-02-15 17:11:20,990 - INFO - 127.0.0.1 - - [15/Feb/2026 17:11:20] "GET /biostar-accounts HTTP/1.1" 200 -
+2026-02-15 17:11:21,929 - INFO - UNAUTHORIZED_ACCESS_ATTEMPT - admin_route - User: None - IP: 127.0.0.1
+2026-02-15 17:11:21,930 - INFO - 127.0.0.1 - - [15/Feb/2026 17:11:21] "[32mGET /edit-biostar-account/1 HTTP/1.1[0m" 302 -
+2026-02-15 17:11:21,939 - INFO - 127.0.0.1 - - [15/Feb/2026 17:11:21] "GET /dashboard HTTP/1.1" 200 -
+2026-02-15 17:11:24,992 - INFO - 127.0.0.1 - - [15/Feb/2026 17:11:24] "GET /biostar-accounts HTTP/1.1" 200 -
+2026-02-24 19:14:05,955 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.50.194:5000
+2026-02-24 19:14:05,955 - INFO - [33mPress CTRL+C to quit[0m
+2026-02-24 19:14:05,983 - INFO -  * Restarting with stat
+2026-02-24 19:14:07,672 - WARNING -  * Debugger is active!
+2026-02-24 19:14:07,676 - INFO -  * Debugger PIN: 807-076-262
+2026-02-24 19:14:29,333 - INFO -  * Detected change in 'D:\\swart harddrive\\code\\Biosupport Clients\\main.py', reloading
+2026-02-24 19:14:29,550 - INFO -  * Restarting with stat
+2026-02-24 19:14:30,884 - WARNING -  * Debugger is active!
+2026-02-24 19:14:30,888 - INFO -  * Debugger PIN: 807-076-262
+2026-02-24 19:16:11,697 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.50.194:5000
+2026-02-24 19:16:11,698 - INFO - [33mPress CTRL+C to quit[0m
+2026-02-24 19:16:11,701 - INFO -  * Restarting with stat
+2026-02-24 19:16:13,257 - WARNING -  * Debugger is active!
+2026-02-24 19:16:13,260 - INFO -  * Debugger PIN: 807-076-262
+2026-02-24 19:18:36,764 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.50.194:5000
+2026-02-24 19:18:36,765 - INFO - [33mPress CTRL+C to quit[0m
+2026-02-24 19:18:36,768 - INFO -  * Restarting with stat
+2026-02-24 19:18:37,946 - WARNING -  * Debugger is active!
+2026-02-24 19:18:37,947 - INFO -  * Debugger PIN: 807-076-262
+2026-02-24 19:19:01,577 - INFO - 127.0.0.1 - - [24/Feb/2026 19:19:01] "[32mGET / HTTP/1.1[0m" 302 -
+2026-02-24 19:19:01,648 - INFO - 127.0.0.1 - - [24/Feb/2026 19:19:01] "GET /login HTTP/1.1" 200 -
+2026-02-24 19:19:57,785 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.50.194:5000
+2026-02-24 19:19:57,785 - INFO - [33mPress CTRL+C to quit[0m
+2026-02-24 19:19:57,789 - INFO -  * Restarting with stat
+2026-02-24 19:19:59,363 - WARNING -  * Debugger is active!
+2026-02-24 19:19:59,367 - INFO -  * Debugger PIN: 807-076-262
+2026-02-24 19:20:01,470 - INFO - 127.0.0.1 - - [24/Feb/2026 19:20:01] "[32mGET / HTTP/1.1[0m" 302 -
+2026-02-24 19:20:01,530 - INFO - 127.0.0.1 - - [24/Feb/2026 19:20:01] "GET /login HTTP/1.1" 200 -
+2026-02-24 19:20:02,539 - INFO - 127.0.0.1 - - [24/Feb/2026 19:20:02] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2026-02-24 19:20:11,584 - INFO - LOGIN_FAILED - authentication - User: None - IP: 127.0.0.1
+2026-02-24 19:20:11,588 - INFO - 127.0.0.1 - - [24/Feb/2026 19:20:11] "POST /login HTTP/1.1" 200 -
+2026-02-24 19:20:11,761 - INFO - 127.0.0.1 - - [24/Feb/2026 19:20:11] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2026-02-24 19:20:20,657 - INFO - LOGIN_FAILED - authentication - User: None - IP: 127.0.0.1
+2026-02-24 19:20:20,660 - INFO - 127.0.0.1 - - [24/Feb/2026 19:20:20] "POST /login HTTP/1.1" 200 -
+2026-02-24 19:20:20,836 - INFO - 127.0.0.1 - - [24/Feb/2026 19:20:20] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2026-02-24 19:21:22,885 - INFO - LOGIN_FAILED - authentication - User: None - IP: 127.0.0.1
+2026-02-24 19:21:22,889 - INFO - 127.0.0.1 - - [24/Feb/2026 19:21:22] "POST /login HTTP/1.1" 200 -
+2026-02-24 19:21:23,100 - INFO - 127.0.0.1 - - [24/Feb/2026 19:21:23] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2026-02-24 19:21:29,710 - INFO - 127.0.0.1 - - [24/Feb/2026 19:21:29] "GET /login HTTP/1.1" 200 -
+2026-02-24 19:22:34,812 - INFO - 127.0.0.1 - - [24/Feb/2026 19:22:34] "GET /login HTTP/1.1" 200 -
+2026-02-24 19:23:57,142 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.50.194:5000
+2026-02-24 19:23:57,143 - INFO - [33mPress CTRL+C to quit[0m
+2026-02-24 19:23:57,146 - INFO -  * Restarting with stat
+2026-02-24 19:23:58,447 - WARNING -  * Debugger is active!
+2026-02-24 19:23:58,451 - INFO -  * Debugger PIN: 807-076-262
+2026-02-24 19:24:06,836 - INFO - LOGIN_SUCCESS - authentication - User: 1 - IP: 127.0.0.1
+2026-02-24 19:24:06,842 - INFO - 127.0.0.1 - - [24/Feb/2026 19:24:06] "[32mPOST /login HTTP/1.1[0m" 302 -
+2026-02-24 19:24:06,999 - INFO - 127.0.0.1 - - [24/Feb/2026 19:24:06] "GET /dashboard HTTP/1.1" 200 -
+2026-02-24 19:24:07,186 - INFO - 127.0.0.1 - - [24/Feb/2026 19:24:07] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2026-02-24 19:24:15,646 - INFO - 127.0.0.1 - - [24/Feb/2026 19:24:15] "GET /hikvision-accounts HTTP/1.1" 200 -
+2026-02-24 19:24:15,756 - INFO - 127.0.0.1 - - [24/Feb/2026 19:24:15] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2026-02-24 19:24:18,158 - INFO - 127.0.0.1 - - [24/Feb/2026 19:24:18] "GET /biostar-accounts HTTP/1.1" 200 -
+2026-02-24 19:24:18,262 - INFO - 127.0.0.1 - - [24/Feb/2026 19:24:18] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2026-02-24 19:24:20,922 - INFO - 127.0.0.1 - - [24/Feb/2026 19:24:20] "GET /edit-biostar-account/1 HTTP/1.1" 200 -
+2026-02-24 19:24:21,095 - INFO - 127.0.0.1 - - [24/Feb/2026 19:24:21] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2026-02-24 19:24:23,892 - INFO - 127.0.0.1 - - [24/Feb/2026 19:24:23] "GET /biostar-accounts HTTP/1.1" 200 -
+2026-02-24 19:24:24,005 - INFO - 127.0.0.1 - - [24/Feb/2026 19:24:24] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2026-02-24 19:24:27,142 - INFO - 127.0.0.1 - - [24/Feb/2026 19:24:27] "[32mPOST /delete-biostar-account/1 HTTP/1.1[0m" 302 -
+2026-02-24 19:24:27,162 - INFO - 127.0.0.1 - - [24/Feb/2026 19:24:27] "GET /biostar-accounts HTTP/1.1" 200 -
+2026-02-24 19:24:27,262 - INFO - 127.0.0.1 - - [24/Feb/2026 19:24:27] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2026-02-24 19:24:29,744 - INFO - 127.0.0.1 - - [24/Feb/2026 19:24:29] "GET /dashboard HTTP/1.1" 200 -
+2026-02-24 19:24:29,863 - INFO - 127.0.0.1 - - [24/Feb/2026 19:24:29] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2026-02-24 19:29:17,103 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.50.194:5000
+2026-02-24 19:29:17,104 - INFO - [33mPress CTRL+C to quit[0m
+2026-02-24 19:29:17,107 - INFO -  * Restarting with stat
+2026-02-24 19:29:18,621 - WARNING -  * Debugger is active!
+2026-02-24 19:29:18,625 - INFO -  * Debugger PIN: 807-076-262
+2026-02-24 19:29:18,929 - INFO - 127.0.0.1 - - [24/Feb/2026 19:29:18] "GET /dashboard HTTP/1.1" 200 -
+2026-02-24 19:29:19,039 - INFO - 127.0.0.1 - - [24/Feb/2026 19:29:19] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2026-02-24 19:29:21,285 - INFO - 127.0.0.1 - - [24/Feb/2026 19:29:21] "[32mGET /logout HTTP/1.1[0m" 302 -
+2026-02-24 19:29:21,310 - INFO - 127.0.0.1 - - [24/Feb/2026 19:29:21] "GET /login HTTP/1.1" 200 -
+2026-02-24 19:29:21,402 - INFO - 127.0.0.1 - - [24/Feb/2026 19:29:21] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2026-02-24 19:29:30,768 - INFO - LOGIN_SUCCESS - authentication - User: 1 - IP: 127.0.0.1
+2026-02-24 19:29:30,773 - INFO - 127.0.0.1 - - [24/Feb/2026 19:29:30] "[32mPOST /login HTTP/1.1[0m" 302 -
+2026-02-24 19:29:30,818 - INFO - 127.0.0.1 - - [24/Feb/2026 19:29:30] "GET /dashboard HTTP/1.1" 200 -
+2026-02-24 19:29:31,008 - INFO - 127.0.0.1 - - [24/Feb/2026 19:29:31] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2026-02-24 19:29:36,839 - INFO - 127.0.0.1 - - [24/Feb/2026 19:29:36] "GET /biostar-accounts HTTP/1.1" 200 -
+2026-02-24 19:29:36,963 - INFO - 127.0.0.1 - - [24/Feb/2026 19:29:36] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2026-02-24 19:29:38,198 - INFO - 127.0.0.1 - - [24/Feb/2026 19:29:38] "GET /dashboard HTTP/1.1" 200 -
+2026-02-24 19:29:38,322 - INFO - 127.0.0.1 - - [24/Feb/2026 19:29:38] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2026-02-24 19:29:41,997 - INFO - 127.0.0.1 - - [24/Feb/2026 19:29:41] "GET /users HTTP/1.1" 200 -
+2026-02-24 19:29:42,135 - INFO - 127.0.0.1 - - [24/Feb/2026 19:29:42] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2026-02-24 19:37:14,556 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.50.194:5000
+2026-02-24 19:37:14,556 - INFO - [33mPress CTRL+C to quit[0m
+2026-02-24 19:37:14,557 - INFO -  * Restarting with stat
+2026-02-24 19:37:15,210 - WARNING -  * Debugger is active!
+2026-02-24 19:37:15,212 - INFO -  * Debugger PIN: 807-076-262
+2026-02-24 19:37:16,947 - INFO - 127.0.0.1 - - [24/Feb/2026 19:37:16] "[32mGET / HTTP/1.1[0m" 302 -
+2026-02-24 19:37:16,992 - INFO - 127.0.0.1 - - [24/Feb/2026 19:37:16] "GET /dashboard HTTP/1.1" 200 -
+2026-02-24 19:37:17,054 - INFO - 127.0.0.1 - - [24/Feb/2026 19:37:17] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2026-02-24 19:37:19,549 - INFO - 127.0.0.1 - - [24/Feb/2026 19:37:19] "[32mGET /logout HTTP/1.1[0m" 302 -
+2026-02-24 19:37:19,558 - INFO - 127.0.0.1 - - [24/Feb/2026 19:37:19] "GET /login HTTP/1.1" 200 -
+2026-02-24 19:37:19,601 - INFO - 127.0.0.1 - - [24/Feb/2026 19:37:19] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2026-02-24 19:37:29,850 - INFO - LOGIN_SUCCESS - authentication - User: 1 - IP: 127.0.0.1
+2026-02-24 19:37:29,853 - INFO - 127.0.0.1 - - [24/Feb/2026 19:37:29] "[32mPOST /login HTTP/1.1[0m" 302 -
+2026-02-24 19:37:29,868 - INFO - 127.0.0.1 - - [24/Feb/2026 19:37:29] "GET /dashboard HTTP/1.1" 200 -
+2026-02-24 19:37:29,920 - INFO - 127.0.0.1 - - [24/Feb/2026 19:37:29] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2026-02-24 19:37:35,231 - INFO - 127.0.0.1 - - [24/Feb/2026 19:37:35] "GET /biostar-accounts HTTP/1.1" 200 -
+2026-02-24 19:37:35,268 - INFO - 127.0.0.1 - - [24/Feb/2026 19:37:35] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2026-02-24 19:37:37,623 - INFO - 127.0.0.1 - - [24/Feb/2026 19:37:37] "GET /import-accounts/biostar HTTP/1.1" 200 -
+2026-02-24 19:37:37,668 - INFO - 127.0.0.1 - - [24/Feb/2026 19:37:37] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2026-02-24 19:39:11,509 - INFO - 127.0.0.1 - - [24/Feb/2026 19:39:11] "GET /dashboard HTTP/1.1" 200 -
+2026-02-24 19:39:11,576 - INFO - 127.0.0.1 - - [24/Feb/2026 19:39:11] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2026-02-24 19:39:17,147 - INFO - 127.0.0.1 - - [24/Feb/2026 19:39:17] "GET /users HTTP/1.1" 200 -
+2026-02-24 19:39:17,206 - INFO - 127.0.0.1 - - [24/Feb/2026 19:39:17] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2026-02-24 19:44:42,554 - INFO - 127.0.0.1 - - [24/Feb/2026 19:44:42] "GET /biostar-accounts HTTP/1.1" 200 -
+2026-02-24 19:44:42,598 - INFO - 127.0.0.1 - - [24/Feb/2026 19:44:42] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2026-02-24 19:44:44,198 - INFO - 127.0.0.1 - - [24/Feb/2026 19:44:44] "GET /import-accounts/biostar HTTP/1.1" 200 -
+2026-02-24 19:44:44,239 - INFO - 127.0.0.1 - - [24/Feb/2026 19:44:44] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2026-02-24 19:46:26,423 - INFO - The CSRF token is missing.
+2026-02-24 19:46:26,425 - INFO - 127.0.0.1 - - [24/Feb/2026 19:46:26] "[31m[1mPOST /import-accounts/biostar HTTP/1.1[0m" 400 -
+2026-02-24 19:46:26,458 - INFO - 127.0.0.1 - - [24/Feb/2026 19:46:26] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2026-02-24 19:46:29,912 - INFO - 127.0.0.1 - - [24/Feb/2026 19:46:29] "GET /import-accounts/biostar HTTP/1.1" 200 -
+2026-02-24 19:46:29,943 - INFO - 127.0.0.1 - - [24/Feb/2026 19:46:29] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2026-02-24 19:46:31,653 - INFO - The CSRF token is missing.
+2026-02-24 19:46:31,654 - INFO - 127.0.0.1 - - [24/Feb/2026 19:46:31] "[31m[1mPOST /import-accounts/biostar HTTP/1.1[0m" 400 -
+2026-02-24 19:46:31,679 - INFO - 127.0.0.1 - - [24/Feb/2026 19:46:31] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2026-02-24 19:48:35,950 - INFO - 127.0.0.1 - - [24/Feb/2026 19:48:35] "GET /import-accounts/biostar HTTP/1.1" 200 -
+2026-02-24 19:48:35,995 - INFO - 127.0.0.1 - - [24/Feb/2026 19:48:35] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2026-02-24 19:48:37,286 - INFO - 127.0.0.1 - - [24/Feb/2026 19:48:37] "GET /dashboard HTTP/1.1" 200 -
+2026-02-24 19:48:37,338 - INFO - 127.0.0.1 - - [24/Feb/2026 19:48:37] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2026-02-24 19:48:38,073 - INFO -  * Detected change in 'D:\\swart harddrive\\code\\Biosupport Clients\\main.py', reloading
+2026-02-24 19:48:38,379 - INFO -  * Restarting with stat
+2026-02-24 19:48:39,141 - WARNING -  * Debugger is active!
+2026-02-24 19:48:39,143 - INFO -  * Debugger PIN: 807-076-262
+2026-02-24 19:48:39,258 - INFO - 127.0.0.1 - - [24/Feb/2026 19:48:39] "GET /dashboard HTTP/1.1" 200 -
+2026-02-24 19:48:39,297 - INFO - 127.0.0.1 - - [24/Feb/2026 19:48:39] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2026-02-24 19:49:33,669 - INFO -  * Detected change in 'D:\\swart harddrive\\code\\Biosupport Clients\\main.py', reloading
+2026-02-24 19:49:33,826 - INFO -  * Restarting with stat
+2026-02-24 19:49:34,461 - WARNING -  * Debugger is active!
+2026-02-24 19:49:34,462 - INFO -  * Debugger PIN: 807-076-262
+2026-02-24 19:52:56,860 - INFO -  * Detected change in 'D:\\swart harddrive\\code\\Biosupport Clients\\main.py', reloading
+2026-02-24 19:52:57,127 - INFO -  * Restarting with stat
+2026-02-24 19:52:57,781 - WARNING -  * Debugger is active!
+2026-02-24 19:52:57,783 - INFO -  * Debugger PIN: 807-076-262
+2026-02-24 19:54:09,579 - INFO -  * Detected change in 'D:\\swart harddrive\\code\\Biosupport Clients\\main.py', reloading
+2026-02-24 19:54:09,710 - INFO -  * Restarting with stat
+2026-02-24 19:54:10,358 - WARNING -  * Debugger is active!
+2026-02-24 19:54:10,360 - INFO -  * Debugger PIN: 807-076-262
+2026-02-24 19:55:15,943 - INFO - 127.0.0.1 - - [24/Feb/2026 19:55:15] "[32mGET / HTTP/1.1[0m" 302 -
+2026-02-24 19:55:16,056 - INFO - 127.0.0.1 - - [24/Feb/2026 19:55:16] "GET /dashboard HTTP/1.1" 200 -
+2026-02-24 19:55:16,164 - INFO - 127.0.0.1 - - [24/Feb/2026 19:55:16] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2026-02-24 19:55:21,402 - INFO - 127.0.0.1 - - [24/Feb/2026 19:55:21] "GET /biostar-accounts HTTP/1.1" 200 -
+2026-02-24 19:55:21,450 - INFO - 127.0.0.1 - - [24/Feb/2026 19:55:21] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2026-02-24 19:55:22,921 - INFO - 127.0.0.1 - - [24/Feb/2026 19:55:22] "GET /add-biostar-account HTTP/1.1" 200 -
+2026-02-24 19:55:22,976 - INFO - 127.0.0.1 - - [24/Feb/2026 19:55:22] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2026-02-24 19:55:50,458 - INFO - 127.0.0.1 - - [24/Feb/2026 19:55:50] "[32mPOST /add-biostar-account HTTP/1.1[0m" 302 -
+2026-02-24 19:55:50,470 - INFO - 127.0.0.1 - - [24/Feb/2026 19:55:50] "GET /biostar-accounts HTTP/1.1" 200 -
+2026-02-24 19:55:50,529 - INFO - 127.0.0.1 - - [24/Feb/2026 19:55:50] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2026-02-24 19:55:53,027 - INFO - 127.0.0.1 - - [24/Feb/2026 19:55:53] "GET /edit-biostar-account/1 HTTP/1.1" 200 -
+2026-02-24 19:55:53,069 - INFO - 127.0.0.1 - - [24/Feb/2026 19:55:53] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2026-02-24 20:19:04,503 - INFO - 127.0.0.1 - - [24/Feb/2026 20:19:04] "[32mPOST /delete-biostar-account/1 HTTP/1.1[0m" 302 -
+2026-02-24 20:19:04,516 - INFO - 127.0.0.1 - - [24/Feb/2026 20:19:04] "GET /biostar-accounts HTTP/1.1" 200 -
+2026-02-24 20:19:04,551 - INFO - 127.0.0.1 - - [24/Feb/2026 20:19:04] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2026-02-24 20:19:06,279 - INFO - 127.0.0.1 - - [24/Feb/2026 20:19:06] "GET /dashboard HTTP/1.1" 200 -
+2026-02-24 20:19:06,322 - INFO - 127.0.0.1 - - [24/Feb/2026 20:19:06] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2026-02-24 20:20:38,038 - INFO - 127.0.0.1 - - [24/Feb/2026 20:20:38] "GET /biostar-accounts HTTP/1.1" 200 -
+2026-02-24 20:20:38,090 - INFO - 127.0.0.1 - - [24/Feb/2026 20:20:38] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2026-02-24 20:20:40,587 - INFO - 127.0.0.1 - - [24/Feb/2026 20:20:40] "GET /dashboard HTTP/1.1" 200 -
+2026-02-24 20:20:40,631 - INFO - 127.0.0.1 - - [24/Feb/2026 20:20:40] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2026-02-24 20:20:43,269 - INFO - 127.0.0.1 - - [24/Feb/2026 20:20:43] "GET /biostar-accounts HTTP/1.1" 200 -
+2026-02-24 20:20:43,314 - INFO - 127.0.0.1 - - [24/Feb/2026 20:20:43] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2026-02-24 20:20:44,946 - INFO - 127.0.0.1 - - [24/Feb/2026 20:20:44] "GET /add-biostar-account HTTP/1.1" 200 -
+2026-02-24 20:20:44,985 - INFO - 127.0.0.1 - - [24/Feb/2026 20:20:44] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2026-02-24 20:24:18,453 - INFO - 127.0.0.1 - - [24/Feb/2026 20:24:18] "[32mGET /dashboard HTTP/1.1[0m" 302 -
+2026-02-24 20:24:18,464 - INFO - 127.0.0.1 - - [24/Feb/2026 20:24:18] "GET /login HTTP/1.1" 200 -
+2026-02-24 20:24:20,303 - INFO - 127.0.0.1 - - [24/Feb/2026 20:24:20] "GET /dashboard HTTP/1.1" 200 -
+2026-02-24 20:24:20,356 - INFO - 127.0.0.1 - - [24/Feb/2026 20:24:20] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2026-02-24 20:26:38,368 - INFO - 127.0.0.1 - - [24/Feb/2026 20:26:38] "GET /users HTTP/1.1" 200 -
+2026-02-24 20:26:38,421 - INFO - 127.0.0.1 - - [24/Feb/2026 20:26:38] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2026-02-24 20:26:40,949 - INFO - 127.0.0.1 - - [24/Feb/2026 20:26:40] "GET /edit-user/2 HTTP/1.1" 200 -
+2026-02-24 20:26:41,004 - INFO - 127.0.0.1 - - [24/Feb/2026 20:26:41] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2026-02-24 20:26:59,873 - INFO - USER_UPDATED - user - User: 1 - IP: 127.0.0.1
+2026-02-24 20:26:59,875 - INFO - 127.0.0.1 - - [24/Feb/2026 20:26:59] "[32mPOST /edit-user/2 HTTP/1.1[0m" 302 -
+2026-02-24 20:26:59,888 - INFO - 127.0.0.1 - - [24/Feb/2026 20:26:59] "GET /users HTTP/1.1" 200 -
+2026-02-24 20:26:59,940 - INFO - 127.0.0.1 - - [24/Feb/2026 20:26:59] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2026-02-24 20:28:42,207 - INFO - 192.168.50.165 - - [24/Feb/2026 20:28:42] "[32mGET / HTTP/1.1[0m" 302 -
+2026-02-24 20:28:43,242 - INFO - 192.168.50.165 - - [24/Feb/2026 20:28:43] "GET /login HTTP/1.1" 200 -
+2026-02-24 20:28:43,437 - INFO - 192.168.50.165 - - [24/Feb/2026 20:28:43] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2026-02-24 20:28:56,083 - INFO - The CSRF session token is missing.
+2026-02-24 20:28:56,084 - INFO - 192.168.50.165 - - [24/Feb/2026 20:28:56] "[31m[1mPOST /login HTTP/1.1[0m" 400 -
+2026-02-24 20:31:53,103 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.50.194:5000
+2026-02-24 20:31:53,103 - INFO - [33mPress CTRL+C to quit[0m
+2026-02-24 20:31:53,105 - INFO -  * Restarting with stat
+2026-02-24 20:31:53,708 - WARNING -  * Debugger is active!
+2026-02-24 20:31:53,710 - INFO -  * Debugger PIN: 807-076-262
+2026-02-24 20:32:15,031 - INFO - The CSRF session token is missing.
+2026-02-24 20:32:15,032 - INFO - 192.168.50.165 - - [24/Feb/2026 20:32:15] "[31m[1mPOST /login HTTP/1.1[0m" 400 -
+2026-02-24 20:32:24,328 - INFO - The CSRF session token is missing.
+2026-02-24 20:32:24,329 - INFO - 192.168.50.165 - - [24/Feb/2026 20:32:24] "[31m[1mPOST /login HTTP/1.1[0m" 400 -
+2026-02-24 20:32:29,118 - INFO - The CSRF session token is missing.
+2026-02-24 20:32:29,119 - INFO - 192.168.50.165 - - [24/Feb/2026 20:32:29] "[31m[1mPOST /login HTTP/1.1[0m" 400 -
+2026-02-24 20:32:34,285 - INFO - 192.168.50.165 - - [24/Feb/2026 20:32:34] "[32mGET / HTTP/1.1[0m" 302 -
+2026-02-24 20:32:34,332 - INFO - 192.168.50.165 - - [24/Feb/2026 20:32:34] "GET /login HTTP/1.1" 200 -
+2026-02-24 20:32:57,525 - INFO - LOGIN_SUCCESS - authentication - User: 2 - IP: 192.168.50.165
+2026-02-24 20:32:57,527 - INFO - 192.168.50.165 - - [24/Feb/2026 20:32:57] "[32mPOST /login HTTP/1.1[0m" 302 -
+2026-02-24 20:32:57,574 - INFO - 192.168.50.165 - - [24/Feb/2026 20:32:57] "GET /dashboard HTTP/1.1" 200 -
+2026-02-24 20:33:04,083 - INFO - 192.168.50.165 - - [24/Feb/2026 20:33:04] "GET /biostar-accounts HTTP/1.1" 200 -
+2026-02-24 20:33:08,945 - INFO - 192.168.50.165 - - [24/Feb/2026 20:33:08] "GET /dashboard HTTP/1.1" 200 -
+2026-02-24 20:33:47,889 - INFO - 192.168.50.165 - - [24/Feb/2026 20:33:47] "[32mGET /logout HTTP/1.1[0m" 302 -
+2026-02-24 20:33:47,932 - INFO - 192.168.50.165 - - [24/Feb/2026 20:33:47] "GET /login HTTP/1.1" 200 -
+2026-02-24 20:34:10,313 - INFO - LOGIN_SUCCESS - authentication - User: 1 - IP: 192.168.50.165
+2026-02-24 20:34:10,316 - INFO - 192.168.50.165 - - [24/Feb/2026 20:34:10] "[32mPOST /login HTTP/1.1[0m" 302 -
+2026-02-24 20:34:10,365 - INFO - 192.168.50.165 - - [24/Feb/2026 20:34:10] "GET /dashboard HTTP/1.1" 200 -
+2026-02-24 20:34:24,748 - INFO - 192.168.50.165 - - [24/Feb/2026 20:34:24] "GET /dashboard HTTP/1.1" 200 -
+2026-02-24 20:34:27,669 - INFO - 192.168.50.165 - - [24/Feb/2026 20:34:27] "GET /users HTTP/1.1" 200 -
+2026-02-27 09:28:15,512 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.10.185:5000
+2026-02-27 09:28:15,513 - INFO - [33mPress CTRL+C to quit[0m
+2026-02-27 09:28:15,525 - INFO -  * Restarting with stat
+2026-02-27 09:28:16,068 - WARNING -  * Debugger is active!
+2026-02-27 09:28:16,070 - INFO -  * Debugger PIN: 130-258-368
+2026-02-27 09:28:59,713 - INFO - 192.168.10.185 - - [27/Feb/2026 09:28:59] "[32mGET / HTTP/1.1[0m" 302 -
+2026-02-27 09:28:59,813 - INFO - 192.168.10.185 - - [27/Feb/2026 09:28:59] "GET /login HTTP/1.1" 200 -
+2026-02-27 09:29:00,136 - INFO - 192.168.10.185 - - [27/Feb/2026 09:29:00] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2026-02-27 09:29:08,937 - INFO - LOGIN_SUCCESS - authentication - User: 1 - IP: 192.168.10.185
+2026-02-27 09:29:08,939 - INFO - 192.168.10.185 - - [27/Feb/2026 09:29:08] "[32mPOST /login HTTP/1.1[0m" 302 -
+2026-02-27 09:29:08,984 - INFO - 192.168.10.185 - - [27/Feb/2026 09:29:08] "GET /dashboard HTTP/1.1" 200 -
+2026-02-27 09:29:13,029 - INFO - 192.168.10.185 - - [27/Feb/2026 09:29:13] "GET /users HTTP/1.1" 200 -
+2026-02-27 09:31:57,932 - INFO - 192.168.10.185 - - [27/Feb/2026 09:31:57] "GET /import-users HTTP/1.1" 200 -
+2026-02-27 09:32:53,729 - INFO - 192.168.10.185 - - [27/Feb/2026 09:32:53] "GET /users HTTP/1.1" 200 -
+2026-03-04 10:36:47,324 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.11.150:5000
+2026-03-04 10:36:47,325 - INFO - [33mPress CTRL+C to quit[0m
+2026-03-04 10:36:47,350 - INFO -  * Restarting with stat
+2026-03-04 10:36:48,205 - WARNING -  * Debugger is active!
+2026-03-04 10:36:48,208 - INFO -  * Debugger PIN: 142-640-212
+2026-03-04 10:38:02,867 - INFO - 127.0.0.1 - - [04/Mar/2026 10:38:02] "[32mGET /dashboard HTTP/1.1[0m" 302 -
+2026-03-04 10:38:02,946 - INFO - 127.0.0.1 - - [04/Mar/2026 10:38:02] "GET /login HTTP/1.1" 200 -
+2026-03-04 10:38:14,276 - INFO - LOGIN - User - User: 1 - IP: None
+2026-03-04 10:38:14,277 - INFO - 127.0.0.1 - - [04/Mar/2026 10:38:14] "[32mPOST /login HTTP/1.1[0m" 302 -
+2026-03-04 10:38:14,300 - INFO - 127.0.0.1 - - [04/Mar/2026 10:38:14] "GET /dashboard HTTP/1.1" 200 -
+2026-03-04 10:38:21,711 - INFO - 127.0.0.1 - - [04/Mar/2026 10:38:21] "[35m[1mGET /api/clients HTTP/1.1[0m" 500 -
+2026-03-04 10:38:21,925 - INFO - 127.0.0.1 - - [04/Mar/2026 10:38:21] "GET /api/clients?__debugger__=yes&cmd=resource&f=style.css HTTP/1.1" 200 -
+2026-03-04 10:38:21,931 - INFO - 127.0.0.1 - - [04/Mar/2026 10:38:21] "GET /api/clients?__debugger__=yes&cmd=resource&f=debugger.js HTTP/1.1" 200 -
+2026-03-04 10:38:21,951 - INFO - 127.0.0.1 - - [04/Mar/2026 10:38:21] "GET /api/clients?__debugger__=yes&cmd=resource&f=console.png HTTP/1.1" 200 -
+2026-03-04 10:38:21,954 - INFO - 127.0.0.1 - - [04/Mar/2026 10:38:21] "[36mGET /api/clients?__debugger__=yes&cmd=resource&f=console.png HTTP/1.1[0m" 304 -
+2026-03-04 11:22:16,874 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.11.150:5000
+2026-03-04 11:22:16,874 - INFO - [33mPress CTRL+C to quit[0m
+2026-03-04 11:22:16,875 - INFO -  * Restarting with stat
+2026-03-04 11:22:17,475 - WARNING -  * Debugger is active!
+2026-03-04 11:22:17,478 - INFO -  * Debugger PIN: 142-640-212
+2026-03-04 11:22:20,776 - INFO - 127.0.0.1 - - [04/Mar/2026 11:22:20] "[32mGET /api/clients HTTP/1.1[0m" 302 -
+2026-03-04 11:22:20,811 - INFO - 127.0.0.1 - - [04/Mar/2026 11:22:20] "GET /login HTTP/1.1" 200 -
+2026-03-04 11:22:29,970 - INFO - 127.0.0.1 - - [04/Mar/2026 11:22:29] "[32mPOST /login HTTP/1.1[0m" 302 -
+2026-03-04 11:22:29,983 - INFO - 127.0.0.1 - - [04/Mar/2026 11:22:29] "GET /login HTTP/1.1" 200 -
+2026-03-04 11:22:39,434 - INFO - 127.0.0.1 - - [04/Mar/2026 11:22:39] "[32mPOST /login HTTP/1.1[0m" 302 -
+2026-03-04 11:22:39,444 - INFO - 127.0.0.1 - - [04/Mar/2026 11:22:39] "GET /login HTTP/1.1" 200 -
+2026-03-04 11:23:00,513 - INFO - ratelimit 5 per 1 minute (127.0.0.1) exceeded at endpoint: login
+2026-03-04 11:23:00,513 - INFO - 127.0.0.1 - - [04/Mar/2026 11:23:00] "[31m[1mPOST /login HTTP/1.1[0m" 429 -
+2026-03-04 11:25:33,921 - INFO - 127.0.0.1 - - [04/Mar/2026 11:25:33] "[32mPOST /login HTTP/1.1[0m" 302 -
+2026-03-04 11:25:33,926 - INFO - 127.0.0.1 - - [04/Mar/2026 11:25:33] "GET /login HTTP/1.1" 200 -
+2026-03-04 11:25:46,002 - INFO - 127.0.0.1 - - [04/Mar/2026 11:25:46] "[32mPOST /login HTTP/1.1[0m" 302 -
+2026-03-04 11:25:46,009 - INFO - 127.0.0.1 - - [04/Mar/2026 11:25:46] "GET /login HTTP/1.1" 200 -
+2026-03-05 15:53:00,665 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.11.150:5000
+2026-03-05 15:53:00,673 - INFO - [33mPress CTRL+C to quit[0m
+2026-03-05 15:53:00,734 - INFO -  * Restarting with stat
+2026-03-05 15:53:02,318 - WARNING -  * Debugger is active!
+2026-03-05 15:53:02,324 - INFO -  * Debugger PIN: 142-640-212
+2026-03-05 15:53:11,783 - INFO - 192.168.11.80 - - [05/Mar/2026 15:53:11] "[32mGET / HTTP/1.1[0m" 302 -
+2026-03-05 15:53:11,941 - INFO - 192.168.11.80 - - [05/Mar/2026 15:53:11] "GET /login HTTP/1.1" 200 -
+2026-03-05 15:53:12,222 - INFO - 192.168.11.80 - - [05/Mar/2026 15:53:12] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2026-03-05 15:53:29,028 - INFO - 192.168.11.80 - - [05/Mar/2026 15:53:29] "[32mPOST /login HTTP/1.1[0m" 302 -
+2026-03-05 15:53:29,307 - INFO - 192.168.11.80 - - [05/Mar/2026 15:53:29] "GET /login HTTP/1.1" 200 -
+2026-03-05 15:54:08,984 - INFO - 192.168.11.80 - - [05/Mar/2026 15:54:08] "[32mPOST /login HTTP/1.1[0m" 302 -
+2026-03-05 15:54:09,029 - INFO - 192.168.11.80 - - [05/Mar/2026 15:54:09] "GET /login HTTP/1.1" 200 -
+2026-03-05 15:54:17,614 - INFO - 127.0.0.1 - - [05/Mar/2026 15:54:17] "[32mGET /dashboard HTTP/1.1[0m" 302 -
+2026-03-05 15:54:17,645 - INFO - 127.0.0.1 - - [05/Mar/2026 15:54:17] "GET /login HTTP/1.1" 200 -
+2026-03-05 15:54:25,385 - INFO - 127.0.0.1 - - [05/Mar/2026 15:54:25] "[32mPOST /login HTTP/1.1[0m" 302 -
+2026-03-05 15:54:25,429 - INFO - 127.0.0.1 - - [05/Mar/2026 15:54:25] "GET /login HTTP/1.1" 200 -
+2026-03-05 15:54:28,027 - INFO - 192.168.11.80 - - [05/Mar/2026 15:54:28] "[32mPOST /login HTTP/1.1[0m" 302 -
+2026-03-05 15:54:28,060 - INFO - 192.168.11.80 - - [05/Mar/2026 15:54:28] "GET /login HTTP/1.1" 200 -
+2026-03-05 15:54:38,807 - INFO - 192.168.11.80 - - [05/Mar/2026 15:54:38] "GET /login HTTP/1.1" 200 -
+2026-03-05 15:54:41,141 - INFO - 192.168.11.80 - - [05/Mar/2026 15:54:41] "GET /login HTTP/1.1" 200 -
+2026-03-05 15:54:42,757 - INFO - 192.168.11.80 - - [05/Mar/2026 15:54:42] "GET /login HTTP/1.1" 200 -
+2026-03-05 15:54:43,321 - INFO - ratelimit 5 per 1 minute (192.168.11.80) exceeded at endpoint: login
+2026-03-05 15:54:43,321 - INFO - 192.168.11.80 - - [05/Mar/2026 15:54:43] "[31m[1mGET /login HTTP/1.1[0m" 429 -
+2026-03-05 15:54:55,100 - INFO - 127.0.0.1 - - [05/Mar/2026 15:54:55] "[32mPOST /login HTTP/1.1[0m" 302 -
+2026-03-05 15:54:55,111 - INFO - 127.0.0.1 - - [05/Mar/2026 15:54:55] "GET /login HTTP/1.1" 200 -
+2026-03-05 15:54:55,518 - INFO - ratelimit 5 per 1 minute (192.168.11.80) exceeded at endpoint: login
+2026-03-05 15:54:55,520 - INFO - 192.168.11.80 - - [05/Mar/2026 15:54:55] "[31m[1mGET /login HTTP/1.1[0m" 429 -
+2026-03-05 15:55:10,378 - INFO - ratelimit 5 per 1 minute (192.168.11.80) exceeded at endpoint: login
+2026-03-05 15:55:10,378 - INFO - 192.168.11.80 - - [05/Mar/2026 15:55:10] "[31m[1mGET /login HTTP/1.1[0m" 429 -
+2026-03-05 15:55:40,821 - INFO - 192.168.11.80 - - [05/Mar/2026 15:55:40] "GET /login HTTP/1.1" 200 -
+2026-03-05 15:57:56,120 - INFO - 127.0.0.1 - - [05/Mar/2026 15:57:56] "[32mPOST /login HTTP/1.1[0m" 302 -
+2026-03-05 15:57:56,164 - INFO - 127.0.0.1 - - [05/Mar/2026 15:57:56] "GET /login HTTP/1.1" 200 -
+2026-03-05 15:58:30,847 - INFO - 127.0.0.1 - - [05/Mar/2026 15:58:30] "[32mPOST /login HTTP/1.1[0m" 302 -
+2026-03-05 15:58:30,853 - INFO - 127.0.0.1 - - [05/Mar/2026 15:58:30] "GET /login HTTP/1.1" 200 -
+2026-03-05 16:02:47,988 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.11.150:5000
+2026-03-05 16:02:47,989 - INFO - [33mPress CTRL+C to quit[0m
+2026-03-05 16:02:47,989 - INFO -  * Restarting with stat
+2026-03-05 16:02:48,617 - WARNING -  * Debugger is active!
+2026-03-05 16:02:48,619 - INFO -  * Debugger PIN: 142-640-212
+2026-03-05 16:03:04,772 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.11.150:5000
+2026-03-05 16:03:04,772 - INFO - [33mPress CTRL+C to quit[0m
+2026-03-05 16:03:04,773 - INFO -  * Restarting with stat
+2026-03-05 16:03:05,438 - WARNING -  * Debugger is active!
+2026-03-05 16:03:05,441 - INFO -  * Debugger PIN: 142-640-212
+2026-03-05 16:03:25,081 - INFO - 127.0.0.1 - - [05/Mar/2026 16:03:25] "[32mPOST /login HTTP/1.1[0m" 302 -
+2026-03-05 16:03:25,103 - INFO - 127.0.0.1 - - [05/Mar/2026 16:03:25] "GET /login HTTP/1.1" 200 -
+2026-03-05 16:03:31,264 - INFO - 127.0.0.1 - - [05/Mar/2026 16:03:31] "GET /login HTTP/1.1" 200 -
+2026-03-05 16:03:41,104 - INFO - 127.0.0.1 - - [05/Mar/2026 16:03:41] "[32mPOST /login HTTP/1.1[0m" 302 -
+2026-03-05 16:03:41,109 - INFO - 127.0.0.1 - - [05/Mar/2026 16:03:41] "GET /login HTTP/1.1" 200 -
+2026-03-05 16:07:34,772 - INFO - 127.0.0.1 - - [05/Mar/2026 16:07:34] "[32mPOST /login HTTP/1.1[0m" 302 -
+2026-03-05 16:07:34,776 - INFO - 127.0.0.1 - - [05/Mar/2026 16:07:34] "GET /login HTTP/1.1" 200 -
+2026-03-05 16:08:38,130 - INFO - 127.0.0.1 - - [05/Mar/2026 16:08:38] "[32mPOST /login HTTP/1.1[0m" 302 -
+2026-03-05 16:08:38,137 - INFO - 127.0.0.1 - - [05/Mar/2026 16:08:38] "GET /login HTTP/1.1" 200 -
+2026-03-05 16:10:30,103 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.11.150:5000
+2026-03-05 16:10:30,103 - INFO - [33mPress CTRL+C to quit[0m
+2026-03-05 16:10:30,105 - INFO -  * Restarting with stat
+2026-03-05 16:10:30,678 - WARNING -  * Debugger is active!
+2026-03-05 16:10:30,681 - INFO -  * Debugger PIN: 142-640-212
+2026-03-05 16:10:37,127 - INFO - 127.0.0.1 - - [05/Mar/2026 16:10:37] "[32mPOST /login HTTP/1.1[0m" 302 -
+2026-03-05 16:10:37,141 - INFO - 127.0.0.1 - - [05/Mar/2026 16:10:37] "GET /login HTTP/1.1" 200 -
+2026-03-05 16:10:44,260 - INFO - 127.0.0.1 - - [05/Mar/2026 16:10:44] "[32mPOST /login HTTP/1.1[0m" 302 -
+2026-03-05 16:10:44,266 - INFO - 127.0.0.1 - - [05/Mar/2026 16:10:44] "GET /login HTTP/1.1" 200 -
+2026-03-05 16:11:01,278 - INFO - 127.0.0.1 - - [05/Mar/2026 16:11:01] "[32mPOST /login HTTP/1.1[0m" 302 -
+2026-03-05 16:11:01,281 - INFO - ratelimit 5 per 1 minute (127.0.0.1) exceeded at endpoint: login
+2026-03-05 16:11:01,283 - INFO - 127.0.0.1 - - [05/Mar/2026 16:11:01] "[31m[1mGET /login HTTP/1.1[0m" 429 -
+2026-03-05 16:13:13,243 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.11.150:5000
+2026-03-05 16:13:13,243 - INFO - [33mPress CTRL+C to quit[0m
+2026-03-05 16:13:13,255 - INFO -  * Restarting with stat
+2026-03-05 16:13:13,831 - WARNING -  * Debugger is active!
+2026-03-05 16:13:13,833 - INFO -  * Debugger PIN: 283-912-900
+2026-03-05 16:14:38,971 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.11.150:5000
+2026-03-05 16:14:38,971 - INFO - [33mPress CTRL+C to quit[0m
+2026-03-05 16:14:38,972 - INFO -  * Restarting with stat
+2026-03-05 16:14:39,518 - WARNING -  * Debugger is active!
+2026-03-05 16:14:39,519 - INFO -  * Debugger PIN: 283-912-900
+2026-03-05 16:14:52,031 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.11.150:5000
+2026-03-05 16:14:52,031 - INFO - [33mPress CTRL+C to quit[0m
+2026-03-05 16:14:52,032 - INFO -  * Restarting with stat
+2026-03-05 16:14:52,573 - WARNING -  * Debugger is active!
+2026-03-05 16:14:52,575 - INFO -  * Debugger PIN: 283-912-900
+2026-03-05 16:14:57,831 - INFO - 127.0.0.1 - - [05/Mar/2026 16:14:57] "GET /login HTTP/1.1" 200 -
+2026-03-05 16:16:16,798 - INFO - 127.0.0.1 - - [05/Mar/2026 16:16:16] "GET /login HTTP/1.1" 200 -
+2026-03-05 16:24:03,784 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.11.150:5000
+2026-03-05 16:24:03,784 - INFO - [33mPress CTRL+C to quit[0m
+2026-03-05 16:24:03,785 - INFO -  * Restarting with stat
+2026-03-05 16:24:04,445 - WARNING -  * Debugger is active!
+2026-03-05 16:24:04,447 - INFO -  * Debugger PIN: 142-640-212
+2026-03-05 16:24:12,432 - INFO - 127.0.0.1 - - [05/Mar/2026 16:24:12] "[32mPOST /login HTTP/1.1[0m" 302 -
+2026-03-05 16:24:12,455 - INFO - 127.0.0.1 - - [05/Mar/2026 16:24:12] "GET /login HTTP/1.1" 200 -
+2026-03-05 16:24:15,554 - INFO - 127.0.0.1 - - [05/Mar/2026 16:24:15] "GET /login HTTP/1.1" 200 -
+2026-03-05 16:24:22,909 - INFO - 127.0.0.1 - - [05/Mar/2026 16:24:22] "[32mPOST /login HTTP/1.1[0m" 302 -
+2026-03-05 16:24:22,917 - INFO - 127.0.0.1 - - [05/Mar/2026 16:24:22] "GET /login HTTP/1.1" 200 -
+2026-03-05 16:24:40,931 - INFO - ratelimit 5 per 1 minute (127.0.0.1) exceeded at endpoint: login
+2026-03-05 16:24:40,931 - INFO - 127.0.0.1 - - [05/Mar/2026 16:24:40] "[31m[1mPOST /login HTTP/1.1[0m" 429 -
+2026-03-05 16:24:45,878 - INFO - ratelimit 5 per 1 minute (127.0.0.1) exceeded at endpoint: login
+2026-03-05 16:24:45,878 - INFO - 127.0.0.1 - - [05/Mar/2026 16:24:45] "[31m[1mPOST /login HTTP/1.1[0m" 429 -
+2026-03-05 16:29:09,515 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.11.150:5000
+2026-03-05 16:29:09,515 - INFO - [33mPress CTRL+C to quit[0m
+2026-03-05 16:29:09,516 - INFO -  * Restarting with stat
+2026-03-05 16:29:10,149 - WARNING -  * Debugger is active!
+2026-03-05 16:29:10,152 - INFO -  * Debugger PIN: 142-640-212
+2026-03-05 16:29:13,044 - INFO - LOGIN - User - User: 1 - IP: None
+2026-03-05 16:29:13,048 - INFO - 127.0.0.1 - - [05/Mar/2026 16:29:13] "[32mPOST /login HTTP/1.1[0m" 302 -
+2026-03-05 16:29:13,101 - INFO - 127.0.0.1 - - [05/Mar/2026 16:29:13] "GET /dashboard HTTP/1.1" 200 -
+2026-03-05 16:29:38,634 - INFO - 192.168.11.80 - - [05/Mar/2026 16:29:38] "GET /login HTTP/1.1" 200 -
+2026-03-05 16:29:45,199 - INFO - 192.168.11.80 - - [05/Mar/2026 16:29:45] "[32mPOST /login HTTP/1.1[0m" 302 -
+2026-03-05 16:29:45,231 - INFO - 192.168.11.80 - - [05/Mar/2026 16:29:45] "GET /login HTTP/1.1" 200 -
+2026-03-05 16:30:04,532 - INFO - 127.0.0.1 - - [05/Mar/2026 16:30:04] "GET /api/tickets HTTP/1.1" 200 -
+2026-03-05 16:30:13,191 - INFO - 127.0.0.1 - - [05/Mar/2026 16:30:13] "GET /clients/new HTTP/1.1" 200 -
+2026-03-05 16:30:20,431 - INFO - 127.0.0.1 - - [05/Mar/2026 16:30:20] "GET /api/clients HTTP/1.1" 200 -
+2026-03-05 16:30:24,589 - INFO - 127.0.0.1 - - [05/Mar/2026 16:30:24] "GET /dashboard HTTP/1.1" 200 -
+2026-03-05 16:30:26,405 - INFO - 127.0.0.1 - - [05/Mar/2026 16:30:26] "GET /add-information HTTP/1.1" 200 -
+2026-03-05 16:30:34,257 - INFO - 127.0.0.1 - - [05/Mar/2026 16:30:34] "GET /api/tickets HTTP/1.1" 200 -
+2026-03-05 16:30:42,513 - INFO - 127.0.0.1 - - [05/Mar/2026 16:30:42] "GET /api/clients HTTP/1.1" 200 -
+2026-03-05 16:30:49,218 - INFO - 127.0.0.1 - - [05/Mar/2026 16:30:49] "GET /dashboard HTTP/1.1" 200 -
+2026-03-05 16:31:13,682 - INFO - 127.0.0.1 - - [05/Mar/2026 16:31:13] "GET /launch-dashboard HTTP/1.1" 200 -
+2026-03-05 16:31:36,828 - INFO - 127.0.0.1 - - [05/Mar/2026 16:31:36] "GET /sops HTTP/1.1" 200 -
+2026-03-05 16:31:41,866 - INFO - 127.0.0.1 - - [05/Mar/2026 16:31:41] "GET /dashboard HTTP/1.1" 200 -
+2026-03-05 16:31:47,954 - INFO - 127.0.0.1 - - [05/Mar/2026 16:31:47] "GET /dashboard HTTP/1.1" 200 -
+2026-03-05 16:31:50,798 - INFO - 127.0.0.1 - - [05/Mar/2026 16:31:50] "GET /add-information HTTP/1.1" 200 -
+2026-03-05 16:31:52,860 - INFO - 127.0.0.1 - - [05/Mar/2026 16:31:52] "GET /sops HTTP/1.1" 200 -
+2026-03-05 16:31:54,266 - INFO - 127.0.0.1 - - [05/Mar/2026 16:31:54] "GET /dashboard HTTP/1.1" 200 -
+2026-03-05 16:32:20,127 - INFO - 127.0.0.1 - - [05/Mar/2026 16:32:20] "GET /dashboard HTTP/1.1" 200 -
+2026-03-05 16:32:21,811 - INFO - 127.0.0.1 - - [05/Mar/2026 16:32:21] "GET /dashboard HTTP/1.1" 200 -
+2026-03-05 16:32:25,349 - INFO - 127.0.0.1 - - [05/Mar/2026 16:32:25] "GET /sops HTTP/1.1" 200 -
+2026-03-05 16:32:31,845 - INFO - 127.0.0.1 - - [05/Mar/2026 16:32:31] "GET /sops HTTP/1.1" 200 -
+2026-03-05 16:33:11,015 - INFO - 127.0.0.1 - - [05/Mar/2026 16:33:11] "GET /api/clients HTTP/1.1" 200 -
+2026-03-05 16:33:44,347 - INFO - 127.0.0.1 - - [05/Mar/2026 16:33:44] "GET /dashboard HTTP/1.1" 200 -
+2026-03-05 16:35:46,302 - INFO - 127.0.0.1 - - [05/Mar/2026 16:35:46] "GET /add-information HTTP/1.1" 200 -
+2026-03-05 16:35:47,912 - INFO - 127.0.0.1 - - [05/Mar/2026 16:35:47] "GET /dashboard HTTP/1.1" 200 -
+2026-03-05 16:36:40,006 - INFO - 127.0.0.1 - - [05/Mar/2026 16:36:40] "GET /sops HTTP/1.1" 200 -
+2026-03-05 16:36:41,791 - INFO - 127.0.0.1 - - [05/Mar/2026 16:36:41] "GET /add-information HTTP/1.1" 200 -
+2026-03-05 16:36:43,065 - INFO - 127.0.0.1 - - [05/Mar/2026 16:36:43] "GET /dashboard HTTP/1.1" 200 -
+2026-03-05 16:40:03,904 - INFO - 127.0.0.1 - - [05/Mar/2026 16:40:03] "GET /api/clients HTTP/1.1" 200 -
+2026-03-05 16:40:23,223 - INFO - 127.0.0.1 - - [05/Mar/2026 16:40:23] "GET /dashboard HTTP/1.1" 200 -

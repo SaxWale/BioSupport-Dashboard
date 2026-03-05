@@ -1,0 +1,108 @@
+{% extends "base.html" %}
+
+{% block title %}Dashboard - Biosupport Clients{% endblock %}
+
+{% block content %}
+<div class="row mb-4">
+    <div class="col-md-12">
+        <h2>Dashboard</h2>
+        <p class="text-muted">Welcome, <strong>{{ user.username }}</strong> ({{ user.role|upper }})</p>
+    </div>
+</div>
+
+{% if session.role == 'admin' %}
+    <div class="alert alert-info" role="alert">
+        <strong>Admin Mode:</strong> You have full access to edit and delete information. You can also manage users from the navigation menu.
+    </div>
+{% else %}
+    <div class="alert alert-info" role="alert">
+        <strong>User Mode:</strong> You can view information but cannot edit or delete. Contact an admin for changes.
+    </div>
+{% endif %}
+
+<div class="row">
+    <div class="col-md-12">
+        <h3 class="mt-4">Category Overview</h3>
+        <div class="row">
+            {% for category in categories %}
+                <div class="col-md-6 col-lg-3 mb-3">
+                    <div class="card border-left-primary shadow">
+                        <div class="card-body">
+                            <h5 class="card-title">{{ category }}</h5>
+                            {% if category == 'BIostar' %}
+                                <p class="card-text">
+                                    <strong>Accounts:</strong> {{ category_stats[category]['biostar_accounts'] }}
+                                </p>
+                                <a href="{{ url_for('biostar_accounts') }}" class="btn btn-sm btn-primary">View Accounts</a>
+                            {% else %}
+                                <p class="card-text">
+                                    <strong>Entries:</strong> {{ category_stats[category]['information_entries'] }}
+                                </p>
+                            {% endif %}
+                        </div>
+                    </div>
+                </div>
+            {% endfor %}
+        </div>
+    </div>
+</div>
+
+<style>
+    .card.border-left-primary {
+        border-left: 4px solid #007bff;
+    }
+</style>
+
+<div class="row">
+    <div class="col-md-12">
+        <h3 class="mt-4">Information Entries</h3>
+        {% if information_entries %}
+            {% set categories = ['BIostar', 'ZK Biosecurity', 'HIKvision', 'ZK CV'] %}
+            {% for cat in categories %}
+                {% set cat_entries = information_entries | selectattr('category', 'equalto', cat) | list %}
+                {% if cat_entries %}
+                    <h5 class="mt-4 mb-3">
+                        <span class="badge bg-info">{{ cat }}</span>
+                    </h5>
+                    <div class="table-responsive">
+                        <table class="table table-striped table-hover">
+                            <thead class="table-light">
+                                <tr>
+                                    <th>Title</th>
+                                    <th>Description</th>
+                                    <th>Created By</th>
+                                    <th>Created At</th>
+                                    <th>Actions</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                {% for entry in cat_entries %}
+                                    <tr>
+                                        <td><strong>{{ entry.title }}</strong></td>
+                                        <td>{{ entry.description[:100] }}{% if entry.description|length > 100 %}...{% endif %}</td>
+                                        <td>{{ entry.creator.username }}</td>
+                                        <td>{{ entry.created_at.strftime('%Y-%m-%d %H:%M') }}</td>
+                                        <td>
+                                            {% if session.role == 'admin' %}
+                                                <a href="{{ url_for('edit_information', id=entry.id) }}" class="btn btn-sm btn-warning">Edit</a>
+                                                <form method="POST" action="{{ url_for('delete_information', id=entry.id) }}" style="display:inline;">
+                                                    <input type="hidden" name="csrf_token" value="{{ csrf_token() }}"/>
+                                                    <button type="submit" class="btn btn-sm btn-danger" onclick="return confirm('Are you sure?')">Delete</button>
+                                                </form>
+                                            {% else %}
+                                                <button class="btn btn-sm btn-secondary" disabled>View Only</button>
+                                            {% endif %}
+                                        </td>
+                                    </tr>
+                                {% endfor %}
+                            </tbody>
+                        </table>
+                    </div>
+                {% endif %}
+            {% endfor %}
+        {% else %}
+            <p class="text-muted">No information entries yet.</p>
+        {% endif %}
+    </div>
+</div>
+{% endblock %}
